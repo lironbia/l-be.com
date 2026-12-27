@@ -35,4 +35,4 @@
 ## Optional
 
 - [Full site content in one file](https://l-be.com/llms-full.txt)
-- [Portfolio (PDF, English)](https://l-be.com/liron-bialkovich-portfolio.pdf)
+- [Portfolio](https://l-be.com/portfolio): AI, automation, FinTech and CRM projects, with full recommendations; [in English](https://l-be.com/en/portfolio)
