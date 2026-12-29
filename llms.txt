@@ -21,6 +21,7 @@
 - [L-Be, the business operating system](https://l-be.com/business-ai): one place where people and AI agents work together, with tasks, seats and ownership, approval gates, dashboards, BI and AI traffic management; AI proposes, a person decides
 - [Kala CRM: an Israeli CRM system](https://l-be.com/kala-crm): Liron has accompanied its development since day one and implements it for Israeli companies
 - [GoHighLevel (GHL) in Israel](https://l-be.com/gohighlevel): GHL setup for companies, help for businesses already on GHL, and setting up a GHL agency, in Hebrew
+- [Running a business from Claude with GoHighLevel](https://l-be.com/gohighlevel-claude): GHL as the core system, connected to Claude through HighLevel's official MCP server; what can be asked, permissions, setup
 - [GoHighLevel system with ten AI agents](https://l-be.com/gohighlevel-ai): a ready-made system with a fixed scope: channels, AI agents, pipelines, automations, reports
 - [Moving a GoHighLevel account to an Israeli agency](https://l-be.com/gohighlevel-transfer): what moves, what is set up again, who approves; also support without moving
 - [Opening a GoHighLevel agency in Israel](https://l-be.com/gohighlevel-agency): plans, setup, adaptation to Israel and ongoing support

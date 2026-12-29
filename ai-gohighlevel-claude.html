@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ניהול העסק מתוך Claude, עם GoHighLevel · AI MODE · L-Be</title>
+<meta name="description" content="גרסת AI MODE של העמוד &quot;ניהול העסק מתוך Claude, עם GoHighLevel&quot; באתר L-Be: התוכן המלא של העמוד, בלי עיצוב.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://l-be.com/gohighlevel-claude">
+<link rel="alternate" type="text/markdown" href="https://l-be.com/llms-full.txt" title="Full site content as Markdown">
+<link rel="icon" type="image/png" href="https://l-be.com/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="he_IL">
+<meta property="og:site_name" content="L-Be">
+<meta property="og:title" content="ניהול העסק מתוך Claude, עם GoHighLevel · AI MODE · L-Be">
+<meta property="og:description" content="גרסת AI MODE של העמוד &quot;ניהול העסק מתוך Claude, עם GoHighLevel&quot; באתר L-Be: התוכן המלא של העמוד, בלי עיצוב.">
+<meta property="og:url" content="https://l-be.com/gohighlevel-claude">
+<meta property="og:image" content="https://l-be.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://assets.calendly.com; style-src 'self' 'unsafe-inline' https://assets.calendly.com; img-src 'self' data: blob: https://assets.calendly.com; font-src 'self'; connect-src 'self' https://hook.eu1.make.com; frame-src https://calendly.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<style>
+/* Written to read like the Markdown it mirrors: one column, monospace, visible structure markers. */
+body{margin:0;background:#fff;color:#111;font:14px/1.55 ui-monospace,"Cascadia Mono",Consolas,"Courier New",monospace}
+main{max-width:76ch;margin:0 auto;padding:1rem}
+pre{margin:0 0 1rem;font:inherit;direction:ltr;text-align:left;white-space:pre-wrap;color:#555}
+h1,h2,h3,h4{font:inherit;font-weight:700;margin:1.25rem 0 .25rem}
+h1::before{content:"# "}h2::before{content:"## "}h3::before{content:"### "}h4::before{content:"#### "}
+h1::before,h2::before,h3::before,h4::before,li::before,blockquote::before,hr::before{color:#555;font-weight:400}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+a:focus-visible{outline:3px solid #0b3d91;outline-offset:2px}
+/* Way back to the regular site, always in reach */
+.bar{position:sticky;top:0;z-index:2;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;padding:.5rem 1rem;background:#fff;border-bottom:1px solid #111;font-size:14px}
+.bar a,.bar button{display:inline-flex;align-items:center;min-height:44px;padding:0 .75rem;border:1px solid #111;color:#111;background:#fff;text-decoration:none;font:inherit;font-weight:700;cursor:pointer}
+.bar a.dark{background:#111;color:#fff}
+.bar .real-off,.bar .real-note{display:none}
+/* REAL AI MODE (a joke): the whole page shrunk into one small square in the middle of the screen. Pure CSS. */
+#real:target~.bar .real-on{display:none}
+#real:target~.bar .real-off{display:inline-flex}
+#real:target~.bar .real-note{display:inline}
+#real:target~main{position:fixed;left:50%;top:50%;box-sizing:border-box;width:560vmin;height:560vmin;max-width:none;margin:0;padding:12vmin;overflow:auto;line-height:1.05;background:#fff;border:10px solid #111;transform:translate(-50%,-50%) scale(.1)}
+#real:target~main *{margin:0}
+/* Contact form for AI agents: reads like a request body, works like a normal form */
+.agent{margin:1.5rem 0 0;padding:1rem 1.25rem 1.25rem;background:#0e1420;color:#e8edf5}
+.agent h2{margin-top:0}
+.agent h2::before{color:#7ad3a0}
+.agent a{color:#b9daf7}
+.agent pre{color:#a9efc6;overflow-x:auto;white-space:pre}
+.agent .row{display:grid;grid-template-columns:16ch minmax(0,1fr);gap:.25rem .75rem;align-items:start;margin:.75rem 0}
+.agent .key{color:#74b4f2;text-align:left;padding-top:.7rem}
+.agent .hint{margin:.2rem 0 0;color:#cfd6e2;font-size:13px}
+.agent input[type=text],.agent textarea{box-sizing:border-box;width:100%;min-height:44px;padding:.6rem .7rem;font:inherit;color:#fff;background:#141b2b;border:1px solid #74b4f2;border-radius:0}
+.agent .check{display:flex;gap:.6rem;align-items:center;min-height:44px}
+.agent .check input{width:22px;height:22px;accent-color:#a9efc6}
+.agent [aria-invalid]{border-color:#f8a09b;outline:2px solid #f8a09b}
+.agent input:focus-visible,.agent textarea:focus-visible,.agent button:focus-visible{outline:3px solid #a9efc6;outline-offset:2px}
+.agent button{min-height:44px;padding:0 1.25rem;font:inherit;font-weight:700;color:#0e1420;background:#a9efc6;border:0;cursor:pointer}
+.agent-status{min-height:1.5em;margin:.75rem 0 0;direction:rtl;text-align:right;white-space:pre-wrap}
+.agent-status[data-state=error]{color:#f8a09b}
+@media (max-width:40rem){.agent .row{grid-template-columns:minmax(0,1fr)}.agent .key{padding-top:0}}
+.agent form[data-sent] .row,.agent form[data-sent] button[type=submit]{display:none}
+.agent .form-again{display:none;margin-top:.75rem;background:transparent;color:#a9efc6;border:1px solid #a9efc6}
+.agent form[data-sent] .form-again{display:inline-block}
+p{margin:.25rem 0}
+ul,ol{margin:.25rem 0;padding:0;list-style:none}
+ul ul{padding-inline-start:2ch}
+li{padding:.2rem 0}
+li::before{content:"- "}
+blockquote{margin:.5rem 0}blockquote::before{content:"> "}
+hr{border:0;margin:1rem 0;height:auto}hr::before{content:"---"}
+a{color:#0b3d91}
+.copy-prompt{min-height:44px;padding:0 1rem;font:inherit;font-weight:700;color:#fff;background:#111;border:1px solid #111;cursor:pointer}
+table{border-collapse:collapse;margin:.5rem 0}th,td{border:1px solid #555;padding:.2rem .6rem;text-align:start}
+dt{font-weight:700;margin-top:.5rem}dd{margin:0}
+[lang="en"]{direction:ltr;text-align:left}
+</style>
+</head>
+<body>
+<span id="real"></span>
+<nav class="bar" aria-label="ניווט AI MODE">
+<a class="dark" href="https://l-be.com/gohighlevel-claude">→ לעמוד הרגיל</a>
+<a href="https://l-be.com/ai#tree">עץ האתר</a>
+<a href="https://l-be.com/ai-all">כל האתר בעמוד אחד</a>
+<a href="https://l-be.com/ai#agent-contact">צור קשר</a>
+<button type="button" id="copy-ai">העתקת התוכן</button>
+<span id="copy-ai-status" role="status"></span>
+<a class="real-on" href="#real" lang="en">REAL AI MODE</a>
+<a class="real-off" href="#">חזרה לגודל אנושי</a>
+<span class="real-note">ככה AI אוהב לקרוא: צפוף, קטן ובלי רווחים.</span>
+</nav>
+<main>
+<div id="ai-content">
+<pre>---
+url: https://l-be.com/ai-gohighlevel-claude
+canonical: https://l-be.com/gohighlevel-claude
+site_tree: https://l-be.com/ai#tree
+whole_site: https://l-be.com/ai-all
+language: he
+updated: 2026-10-12
+---</pre>
+<p><a href="https://l-be.com/ai-gohighlevel">GoHighLevel בישראל</a></p>
+      <h1>לנהל את כל העסק בשיחה עם Claude</h1>
+      <p>כל העסק יושב במערכת אחת, GoHighLevel. Claude מחובר אליה, ואתם פשוט אומרים לו מה צריך: לבדוק, לעדכן, להכין, לשלוח. בעברית, בלי לחפש כפתורים.</p>
+      <a href="https://l-be.com/ai#agent-contact">לייעוץ ראשוני חינם</a>
+      <a href="https://calendly.com/subk/intro-call" target="_blank" rel="noopener">לתיאום שיחה ביומן<span class="visually-hidden"> (נפתח בלשונית חדשה)</span></a>
+      <p>הרעיון</p>
+      <h2>מערכת אחת שמחזיקה הכול, ושיחה אחת שמפעילה אותה</h2>
+    <ul>
+      <li><b>GoHighLevel מחזיקה את העסק</b> לקוחות, שיחות, עסקאות, פגישות ותשלומים נמצאים במקום אחד. זו מערכת הליבה, והכול נשען עליה.</li>
+      <li><b>Claude מבין ומבצע</b> כותבים לו בעברית רגילה. הוא מוצא, מסכם, מעדכן ומכין, ישר בתוך המערכת שלכם.</li>
+      <li><b>האוטומציות ממשיכות לבד</b> גם כשאף אחד לא מדבר עם Claude, המערכת עובדת: הודעות יוצאות, תזכורות נשלחות וסוכני ה-AI עונים.</li>
+    </ul>
+      <p>ככה זה נראה</p>
+      <h2>בוקר בעסק, בשלוש הודעות</h2>
+      <p>בלי לפתוח דוחות, ובלי לעבור בין מסכים.</p>
+      <ol>
+        <li><b>אתם</b> <p>מה קרה מאתמול, ומה דחוף?</p></li>
+        <li><b>Claude</b> <p>נכנסו 7 לידים, ושניים עוד לא קיבלו תשובה: דנה ואבי. יש היום 4 פגישות. הצעת המחיר של אורן פתוחה כבר שישה ימים.</p></li>
+        <li><b>אתם</b> <p>תכין תשובה לדנה ולאבי, ותפתח לרון משימה לחזור לאורן.</p></li>
+        <li><b>Claude</b> <p>שתי ההודעות מוכנות לבדיקה, והמשימה של רון נפתחה להיום. לשלוח את ההודעות?</p></li>
+        <li><b>אתם</b> <p>כן.</p></li>
+        <li><b>Claude</b> <p>נשלחו, ומתועדות בכרטיס של כל לקוח.</p></li>
+      </ol>
+      שיחה לדוגמה. השמות והמספרים בדויים.
+      <p>מה אפשר לבקש</p>
+      <h2>כל אגף בעסק, מאותו מקום</h2>
+    <ul>
+      <li><h3>לידים ומכירות</h3><p>מוצא לקוחות ועסקאות, מעדכן שלבים, מוסיף הערות ופותח משימות.</p><p>אילו עסקאות לא זזו כבר שבוע, ומה היה הקשר האחרון?</p></li>
+      <li><h3>שיחות ושירות</h3><p>קורא ומסכם שיחות, מכין תשובות, ושולח או מתזמן אותן אחרי שאישרתם.</p><p>מי מחכה לתשובה יותר מיום?</p></li>
+      <li><h3>יומן ופגישות</h3><p>בודק זמנים פנויים, קובע ומעדכן פגישות וחוסם שעות.</p><p>תמצא שעה פנויה ביום שלישי, ותקבע עם יעל.</p></li>
+      <li><h3>הצעות ותשלומים</h3><p>מכין הצעות מחיר ודרישות תשלום, שולח מסמכים לחתימה ובודק מה שולם.</p><p>מי קיבל הצעה החודש ועוד לא שילם?</p></li>
+      <li><h3>שיווק וקמפיינים</h3><p>מכין ומתזמן אימיילים ופוסטים, ומביא את הנתונים של המודעות.</p><p>איזה קמפיין הביא החודש הכי הרבה לידים, ובכמה?</p></li>
+      <li><h3>תהליכים ואוטומציות</h3><p>הופך תיאור במילים לטיוטה של אוטומציה, ובודק למה שלב נכשל.</p><p>כשנכנס ליד, לתייג אותו, לחכות יומיים ולשלוח תזכורת. תכין טיוטה, בלי לפרסם.</p></li>
+    </ul>
+    <p>לפי <a href="https://help.gohighlevel.com/support/solutions/articles/155000009917" target="_blank" rel="noopener">רשימת היכולות הרשמית של HighLevel<span class="visually-hidden"> (נפתח בלשונית חדשה)</span></a>, נכון ל-29 בדצמבר 2026. בחיבור ל-Claude יש מאות פעולות, והוא ממשיך לגדול.</p>
+      <a href="https://l-be.com/ai#agent-contact">לייעוץ ראשוני חינם</a>
+      <a href="https://calendly.com/subk/intro-call" target="_blank" rel="noopener">לתיאום שיחה ביומן<span class="visually-hidden"> (נפתח בלשונית חדשה)</span></a>
+      <p>מה משתנה</p>
+      <h2>אותן משימות, הרבה פחות עבודה</h2>
+    <table>
+      <caption>איך נראות משימות ניהול לפני החיבור ל-Claude ואחריו</caption>
+      <thead><tr><th scope="col">המשימה</th><th scope="col">עד היום</th><th scope="col">מתוך Claude</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">סיכום שבועי</th><td>מייצאים נתונים, מסדרים בגיליון ומנסחים</td><td>מבקשים סיכום, וממשיכים לשאול עד שמבינים</td></tr>
+        <tr><th scope="row">הכנה לפגישה</th><td>מחפשים מה סוכם, בכמה מקומות</td><td>מקבלים את ההיסטוריה של הלקוח בכמה שורות</td></tr>
+        <tr><th scope="row">ליד שנשכח</th><td>מגלים אותו במקרה</td><td>שואלים מי עוד לא קיבל תשובה</td></tr>
+        <tr><th scope="row">שינוי בתהליך</th><td>מחכים למי שיודע לבנות</td><td>מתארים במילים, ומקבלים טיוטה לבדיקה</td></tr>
+        <tr><th scope="row">עובד חדש</th><td>לומד איפה כל כפתור, באנגלית</td><td>שואל בעברית, ומקבל תשובה מתוך המערכת</td></tr>
+      </tbody>
+    </table>
+      <p>שליטה</p>
+      <h2>Claude מציע ומבצע. אתם מחליטים.</h2>
+    <ul>
+      <li><b>בוחרים מה פתוח</b> בזמן החיבור מסמנים לאיזה חשבון Claude נכנס, ואילו הרשאות הוא מקבל. אפשר להתחיל מקריאה בלבד.</li>
+      <li><b>מאשרים לפני שיוצא</b> אפשר לקבוע ש-Claude יבקש אישור לפני שהוא פועל במערכת. ב-HighLevel יש גם בדיקה נוספת לפני פעולות רגישות או בלתי הפיכות.</li>
+      <li><b>לכל אחד הגישה שלו</b> כל עובד מתחבר עם המשתמש שלו, ומקבל רק את מה שמותר לו לראות ולעשות במערכת.</li>
+      <li><b>מנתקים בכל רגע</b> את הגישה של Claude אפשר לבדוק ולבטל מתוך החשבון, בלי לגעת במערכת עצמה.</li>
+    </ul>
+      <p>ולא רק GoHighLevel</p>
+      <h2>גם המייל, היומן והמסמכים באותה שיחה</h2>
+      <p>ל-Claude אפשר לחבר עוד מערכות, ולכן שאלה אחת יכולה לעבור בין כולן. למשל:</p>
+    <p>תכין אותי לפגישה של 14:00: ההיסטוריה מהמערכת, המייל האחרון, וההצעה מהתיקייה.</p>
+      <p>איך מתחילים</p>
+      <h2>ארבעה צעדים, ומתחילים לדבר עם העסק</h2>
+    <ol>
+      <li><b>מסדרים את הבסיס</b> שלבים, שדות ותהליכים ברורים. Claude טוב כמו המידע שהוא מקבל.</li>
+      <li><b>מחברים</b> מחבר את Claude למערכת, עם ההרשאות שסיכמנו, ובודק כל פעולה.</li>
+      <li><b>מלמדים אותו את העסק</b> איך אתם מדברים, מה דחוף אצלכם, ומה אסור לעשות בלי אישור.</li>
+      <li><b>מתחילים לעבוד</b> הצוות מקבל הדרכה ובקשות מוכנות לכל תפקיד, ואני ממשיך ללוות.</li>
+    </ol>
+      <p>שאלות נפוצות</p>
+      <h2>שאלות ותשובות על GoHighLevel ו-Claude</h2>
+<h3>מה זה MCP?</h3>
+<p>MCP הוא תקן פתוח שמאפשר ל-AI לעבוד בתוך מערכות אחרות, ולא רק לדבר עליהן. HighLevel בנתה חיבור רשמי כזה ל-Claude, ולכן הוא יכול לקרוא ולעדכן את המידע במערכת שלכם.</p>
+<h3>באמת אפשר לעשות מתוך Claude הכול?</h3>
+<p>כמעט כל מה שעושים ביום יום. ב-HighLevel מפרסמים <a href="https://help.gohighlevel.com/support/solutions/articles/155000009917" target="_blank" rel="noopener">רשימה של הפעולות הנתמכות<span class="visually-hidden"> (נפתח בלשונית חדשה)</span></a>, מלידים ושיחות ועד קמפיינים ואוטומציות. דפי נחיתה ומשפכים עדיין בונים במערכת עצמה, וחשבונית מס מפיקים במערכת ישראלית.</p>
+<h3>זה עובד בעברית?</h3>
+<p>כן. כותבים ל-Claude בעברית, והוא עונה בעברית. זה גם פתרון טוב למי שנתקע עד היום בגלל ממשק הניהול באנגלית.</p>
+<h3>איזה מנוי של Claude צריך?</h3>
+<p>לפי Anthropic, <a href="https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp" target="_blank" rel="noopener">חיבורים כאלה זמינים בכל המסלולים<span class="visually-hidden"> (נפתח בלשונית חדשה)</span></a>. במסלול החינמי אפשר לחבר מערכת אחת. לעבודה יומיומית של צוות מתאים מסלול בתשלום, והוא נפרד מהמנוי של GoHighLevel.</p>
+<h3>Claude יכול לטעות?</h3>
+<p>כן, כמו כל AI. לכן מתחילים מקריאה וסיכומים, וכל מה שמגיע ללקוח, מוחק או מחייב עובר דרך אישור שלכם.</p>
+<h3>מה קורה כשאף אחד לא מדבר עם Claude?</h3>
+<p>המערכת ממשיכה לעבוד. את מה שצריך לקרות לבד עושות האוטומציות <a href="https://l-be.com/ai-gohighlevel-ai">וסוכני ה-AI שבתוך GoHighLevel</a>. Claude הוא המקום שבו מנהלים, שואלים ומשנים.</p>
+<h3>מה עם הפרטיות של הלקוחות?</h3>
+<p>כדי לענות, Claude מקבל את המידע שנדרש לבקשה. לכן פותחים לו רק מה שצריך, בודקים את הגדרות הפרטיות של המסלול, ומעדכנים את מדיניות הפרטיות של העסק.</p>
+<h3>כבר יש לי GoHighLevel. אפשר רק לחבר?</h3>
+<p>כן. עוברים על המערכת, מסדרים את מה שמפריע, ומחברים. לא צריך להתחיל מחדש.</p>
+<h3>חייבים Claude?</h3>
+<p>לא. ל-HighLevel יש חיבור גם ל-ChatGPT ולכלים נוספים. אני מקים את זה עם Claude.</p>
+      <p>GoHighLevel</p>
+      <h2>מה הייתם מבקשים מהעסק שלכם?</h2>
+      <p>כתבו לי את הדבר הראשון שהייתם רוצים לשאול או לבקש. אחזור אליכם עם תשובה איך זה ייראה אצלכם.</p>
+        <a href="https://calendly.com/subk/intro-call" target="_blank" rel="noopener">לתיאום שיחה ביומן<span class="visually-hidden"> (נפתח בלשונית חדשה)</span></a>
+        <a href="https://l-be.com/portfolio">הפורטפוליו שלי</a>
+        <a href="https://www.linkedin.com/in/liron-bialkovich-2508a286" target="_blank" rel="noopener">LinkedIn <span class="visually-hidden"> (נפתח בלשונית חדשה)</span></a>
+    <p>[טופס. סוכן AI יכול לשלוח פנייה כאן: <a href="https://l-be.com/ai#agent-contact">https://l-be.com/ai#agent-contact</a>]</p>
+      <p>עוד על GHL</p>
+      <h2>להמשיך לקרוא על GoHighLevel</h2>
+    <ul>
+      <li><b><a href="https://l-be.com/ai-gohighlevel">GoHighLevel בישראל</a></b> מה זו המערכת, למי היא מתאימה ומה צריך להתאים בה לישראל.</li>
+      <li><b><a href="https://l-be.com/ai-gohighlevel-ai">מערכת עם עשרה סוכני AI</a></b> מוצר מוכן לעסקים שרוצים להתחיל לעבוד.</li>
+      <li><b><a href="https://l-be.com/ai-gohighlevel-transfer">העברת מערכת קיימת</a></b> מה עובר, מה מגדירים מחדש ואיך עושים את זה מסודר.</li>
+      <li><b><a href="https://l-be.com/ai-gohighlevel-agency">הקמת סוכנות GHL</a></b> מסלולים, הקמה ותמיכה למי שרוצה סוכנות משלו.</li>
+      <li><b><a href="https://l-be.com/ai-gohighlevel-pricing">כמה עולה GoHighLevel</a></b> המסלולים, התוספות ועלויות השימוש.</li>
+      <li><b><a href="https://l-be.com/ai-gohighlevel-whatsapp">וואטסאפ, טלפון ועברית</a></b> המדריך לעבודה עם GoHighLevel בישראל.</li>
+    </ul>
+    <p>GoHighLevel ו-HighLevel הם סימנים מסחריים של HighLevel Inc., והשם Claude הוא סימן מסחרי של Anthropic. העמוד הזה אינו אתר רשמי של החברות.</p>
+
+<hr>
+<h2>עוד עמודים ב-AI MODE</h2>
+<ul>
+<li><a href="https://l-be.com/ai-home">עמוד הבית</a>
+<ul>
+<li><a href="https://l-be.com/ai-solutions">פתרונות</a></li>
+<li><a href="https://l-be.com/ai-business-ai">מערכת L-Be: מערכת ההפעלה של העסק</a></li>
+<li><a href="https://l-be.com/ai-case-study">מקרה בוחן: הבית של עידה</a></li>
+<li><a href="https://l-be.com/ai-digital-dreams">הגשמת חלומות דיגיטליים: אפיון מערכות וייעוץ</a></li>
+<li><a href="https://l-be.com/ai-liron-bialkovich">אודות: לירון ביאלקוביץ</a></li>
+<li><a href="https://l-be.com/ai-kala-crm">Kala CRM: מערכת CRM ישראלית</a></li>
+<li><a href="https://l-be.com/ai-gohighlevel">GoHighLevel (GHL) בישראל</a></li>
+<li><a href="https://l-be.com/ai-gohighlevel-claude">ניהול העסק מתוך Claude, עם GoHighLevel</a></li>
+<li><a href="https://l-be.com/ai-gohighlevel-ai">מערכת GoHighLevel עם סוכני AI</a></li>
+<li><a href="https://l-be.com/ai-gohighlevel-transfer">העברת מערכת GoHighLevel לסוכנות ישראלית</a></li>
+<li><a href="https://l-be.com/ai-gohighlevel-agency">הקמת סוכנות GoHighLevel בישראל</a></li>
+<li><a href="https://l-be.com/ai-gohighlevel-pricing">כמה עולה GoHighLevel</a></li>
+<li><a href="https://l-be.com/ai-gohighlevel-whatsapp">GoHighLevel, וואטסאפ ועברית בישראל</a></li>
+<li><a href="https://l-be.com/ai-accessibility">הצהרת נגישות ומילון מונחים</a></li>
+<li><a href="https://l-be.com/ai-privacy">מדיניות פרטיות</a></li>
+<li><a href="https://l-be.com/ai-terms">תנאי שימוש</a></li>
+</ul>
+</li>
+<li><a href="https://l-be.com/ai-all">כל תוכן האתר בעמוד אחד</a></li>
+<li><a href="https://l-be.com/ai">עמוד הבית של AI MODE: עובדות, שאלות ותשובות וטופס לסוכני AI</a></li>
+</ul>
+</div>
+
+</main>
+<script src="guard.js?v=00cc8510" defer></script>
+<script src="agent.js?v=00cc8510" defer></script>
+<script src="ai.js?v=00cc8510" defer></script>
+</body>
+</html>

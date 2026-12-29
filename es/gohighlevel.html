@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GoHighLevel (GHL) en Israel: implementación en hebreo | L-Be</title>
-<meta name="description" content="GoHighLevel (GHL) en Israel y en hebreo: sistema listo con agentes de IA, traspaso y mantenimiento, y creación de agencias GHL. Liron Bialkovich, L-Be.">
+<meta name="description" content="Implementación de GoHighLevel (GHL) en Israel: el sistema central del negocio, gestionado desde Claude, con agentes de IA y creación de agencias GHL.">
 <meta name="author" content="Liron Bialkovich">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <meta name="theme-color" content="#f3f5f8">
@@ -16,7 +16,7 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
 <meta property="og:title" content="GoHighLevel (GHL) en Israel: implementación en hebreo | L-Be">
-<meta property="og:description" content="GoHighLevel (GHL) en Israel y en hebreo: sistema listo con agentes de IA, traspaso y mantenimiento, y creación de agencias GHL. Liron Bialkovich, L-Be.">
+<meta property="og:description" content="Implementación de GoHighLevel (GHL) en Israel: el sistema central del negocio, gestionado desde Claude, con agentes de IA y creación de agencias GHL.">
 <meta property="og:url" content="https://l-be.com/es/gohighlevel">
 <meta property="og:image" content="https://l-be.com/og.png">
 <meta property="og:image:width" content="1200">
@@ -24,7 +24,7 @@
 <meta property="og:image:alt" content="L-Be: implementación de sistemas CRM e IA para empresas. Liron Bialkovich">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="GoHighLevel (GHL) en Israel: implementación en hebreo | L-Be">
-<meta name="twitter:description" content="GoHighLevel (GHL) en Israel y en hebreo: sistema listo con agentes de IA, traspaso y mantenimiento, y creación de agencias GHL. Liron Bialkovich, L-Be.">
+<meta name="twitter:description" content="Implementación de GoHighLevel (GHL) en Israel: el sistema central del negocio, gestionado desde Claude, con agentes de IA y creación de agencias GHL.">
 <meta name="twitter:image" content="https://l-be.com/og.png">
 <link rel="alternate" type="text/markdown" href="/llms.txt" title="LLM-readable summary">
 <link rel="icon" type="image/png" href="/favicon.png">
@@ -34,9 +34,9 @@
 <link rel="preload" as="font" type="font/woff2" href="/fonts/ibm-plex-sans-hebrew-400-hebrew.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/fonts/ibm-plex-sans-hebrew-400-latin.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/fonts/frank-ruhl-libre-900-hebrew.woff2" crossorigin>
-<link rel="stylesheet" href="/style.css?v=d09541f6">
-<script src="/a11y-early.js?v=d09541f6"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://l-be.com/#organization","name":"L-Be","alternateName":"SubK","url":"https://l-be.com/","logo":"https://l-be.com/logo.png","description":"Consultoría e implementación de sistemas CRM, IA y automatización empresarial para empresas.","slogan":"Implementación de sistemas CRM e IA para empresas","areaServed":{"@type":"Country","name":"Israel"},"knowsAbout":["CRM","AI agents","Business process automation","Systems integration","Sistemas CRM","Agentes de IA","Automatización empresarial"],"founder":{"@id":"https://l-be.com/liron-bialkovich#person"},"sameAs":["https://www.linkedin.com/in/liron-bialkovich-2508a286","https://www.facebook.com/LironBia/","https://subk.co.il/"],"contactPoint":{"@type":"ContactPoint","contactType":"sales","url":"https://l-be.com/#contact","availableLanguage":["he","en"]},"hasOfferCatalog":{"@type":"OfferCatalog","name":"Soluciones","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Agentes de IA y bots","provider":{"@id":"https://l-be.com/#organization"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"CRM, leads y ventas","provider":{"@id":"https://l-be.com/#organization"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Atención y comunicación con clientes","provider":{"@id":"https://l-be.com/#organization"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Pedidos, cobros y finanzas","provider":{"@id":"https://l-be.com/#organization"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Automatización e integraciones","provider":{"@id":"https://l-be.com/#organization"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Gestión, informes y equipo","provider":{"@id":"https://l-be.com/#organization"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Especificación, formación y acompañamiento","provider":{"@id":"https://l-be.com/#organization"}}}]}},{"@type":"Person","@id":"https://l-be.com/liron-bialkovich#person","name":"Liron Bialkovich","alternateName":"Liron Bialkovich","givenName":"Liron","familyName":"Bialkovich","jobTitle":"Consultor y desarrollador independiente: CRM, IA y automatización","description":"Liron Bialkovich es un consultor y desarrollador independiente que construye para empresas sistemas de IA, automatizaciones y sistemas CRM. En L-Be especifica, pone en marcha e implementa sistemas CRM, soluciones de IA y procesos automáticos.","image":"https://l-be.com/liron-bialkovich.jpg","url":"https://l-be.com/liron-bialkovich","mainEntityOfPage":"https://l-be.com/liron-bialkovich","worksFor":{"@id":"https://l-be.com/#organization"},"knowsAbout":["CRM","AI agents","Business process automation","Systems integration","Sistemas CRM","Agentes de IA","Automatización empresarial"],"knowsLanguage":["he","en"],"sameAs":["https://www.linkedin.com/in/liron-bialkovich-2508a286","https://www.youtube.com/@lironbialkovich679","https://subk.co.il/"]},{"@type":"WebSite","@id":"https://l-be.com/#website","url":"https://l-be.com/","name":"L-Be","description":"Consultoría e implementación de sistemas CRM, IA y automatización empresarial para empresas.","inLanguage":"es","publisher":{"@id":"https://l-be.com/#organization"}},{"@type":"WebPage","dateModified":"2026-12-29","@id":"https://l-be.com/gohighlevel#webpage","url":"https://l-be.com/gohighlevel","name":"GoHighLevel (GHL) en Israel","inLanguage":"es","isPartOf":{"@id":"https://l-be.com/#website"},"about":{"@id":"https://l-be.com/#organization"},"author":{"@id":"https://l-be.com/liron-bialkovich#person"},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"L-Be","item":"https://l-be.com/"},{"@type":"ListItem","position":2,"name":"GoHighLevel (GHL) en Israel","item":"https://l-be.com/gohighlevel"}]}},{"@type":"Service","@id":"https://l-be.com/gohighlevel#service","name":"Implementación de GoHighLevel (GHL) en Israel","alternateName":["GHL Israel","HighLevel Israel","Go High Level","Experto en GoHighLevel"],"serviceType":"GoHighLevel implementation, setup and agency onboarding","description":"GoHighLevel (GHL) en Israel y en hebreo: sistema listo con agentes de IA, traspaso y mantenimiento, y creación de agencias GHL. Liron Bialkovich, L-Be.","provider":{"@id":"https://l-be.com/#organization"},"areaServed":{"@type":"Country","name":"Israel"},"availableLanguage":["he","en"]},{"@type":"FAQPage","@id":"https://l-be.com/gohighlevel#faq","inLanguage":"es","mainEntity":[{"@type":"Question","name":"¿Qué es GoHighLevel (GHL)?","acceptedAnswer":{"@type":"Answer","text":"GoHighLevel es una sola plataforma para gestionar ventas, marketing y atención al cliente: CRM, embudos de venta, bandeja de conversaciones, automatizaciones, agendas, formularios, páginas de aterrizaje y agentes de IA. También se la llama HighLevel y, abreviado, GHL."}},{"@type":"Question","name":"¿GHL es adecuada para negocios en Israel?","acceptedAnswer":{"@type":"Answer","text":"Sí, con adaptaciones. El sistema se construyó para el mercado estadounidense, y por eso hay que configurar bien el hebreo, WhatsApp, la telefonía, el procesamiento de pagos y las facturas. Esa es la parte que hago yo."}},{"@type":"Question","name":"¿Se puede trabajar con GHL en hebreo?","acceptedAnswer":{"@type":"Answer","text":"Todo lo que ven los clientes se construye en hebreo: formularios, mensajes, páginas y automatizaciones. El idioma de la interfaz de administración depende de lo que HighLevel admita. El detalle está en la guía para trabajar en Israel."}},{"@type":"Question","name":"¿Qué diferencia hay entre una cuenta normal y una cuenta de agencia?","acceptedAnswer":{"@type":"Answer","text":"Una cuenta de agencia gestiona varias subcuentas, una por cada cliente o negocio. Así una agencia puede montar un sistema para cada cliente, duplicar plantillas listas y poner su marca al sistema."}},{"@type":"Question","name":"Ya tengo una cuenta GHL. ¿Puedo recibir ayuda puntual?","acceptedAnswer":{"@type":"Answer","text":"Sí. Se puede empezar con una sesión de unas horas: repasamos el sistema en conjunto y, después, llega un informe final con recomendaciones y un plan de trabajo."}},{"@type":"Question","name":"¿Se puede pasar a GHL desde otro sistema CRM?","acceptedAnswer":{"@type":"Answer","text":"En la mayoría de los casos, sí. En la conversación de especificación se revisa qué datos y procesos se trasladan, y cómo."}},{"@type":"Question","name":"¿Cuánto cuesta?","acceptedAnswer":{"@type":"Answer","text":"La suscripción de HighLevel empieza en 97 dólares al mes, y también hay costes de uso. La explicación completa está en la página Cuánto cuesta GoHighLevel. El precio de la implementación depende del alcance, y por eso no se publica en el sitio. La primera consulta es gratis."}}]}]}</script>
+<link rel="stylesheet" href="/style.css?v=00cc8510">
+<script src="/a11y-early.js?v=00cc8510"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://l-be.com/#organization","name":"L-Be","alternateName":"SubK","url":"https://l-be.com/","logo":"https://l-be.com/logo.png","description":"Consultoría e implementación de sistemas CRM, IA y automatización empresarial para empresas.","slogan":"Implementación de sistemas CRM e IA para empresas","areaServed":{"@type":"Country","name":"Israel"},"knowsAbout":["CRM","AI agents","Business process automation","Systems integration","Sistemas CRM","Agentes de IA","Automatización empresarial"],"founder":{"@id":"https://l-be.com/liron-bialkovich#person"},"sameAs":["https://www.linkedin.com/in/liron-bialkovich-2508a286","https://www.facebook.com/LironBia/","https://subk.co.il/"],"contactPoint":{"@type":"ContactPoint","contactType":"sales","url":"https://l-be.com/#contact","availableLanguage":["he","en"]},"hasOfferCatalog":{"@type":"OfferCatalog","name":"Soluciones","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Agentes de IA y bots","provider":{"@id":"https://l-be.com/#organization"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"CRM, leads y ventas","provider":{"@id":"https://l-be.com/#organization"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Atención y comunicación con clientes","provider":{"@id":"https://l-be.com/#organization"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Pedidos, cobros y finanzas","provider":{"@id":"https://l-be.com/#organization"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Automatización e integraciones","provider":{"@id":"https://l-be.com/#organization"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Gestión, informes y equipo","provider":{"@id":"https://l-be.com/#organization"}}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Especificación, formación y acompañamiento","provider":{"@id":"https://l-be.com/#organization"}}}]}},{"@type":"Person","@id":"https://l-be.com/liron-bialkovich#person","name":"Liron Bialkovich","alternateName":"Liron Bialkovich","givenName":"Liron","familyName":"Bialkovich","jobTitle":"Consultor y desarrollador independiente: CRM, IA y automatización","description":"Liron Bialkovich es un consultor y desarrollador independiente que construye para empresas sistemas de IA, automatizaciones y sistemas CRM. En L-Be especifica, pone en marcha e implementa sistemas CRM, soluciones de IA y procesos automáticos.","image":"https://l-be.com/liron-bialkovich.jpg","url":"https://l-be.com/liron-bialkovich","mainEntityOfPage":"https://l-be.com/liron-bialkovich","worksFor":{"@id":"https://l-be.com/#organization"},"knowsAbout":["CRM","AI agents","Business process automation","Systems integration","Sistemas CRM","Agentes de IA","Automatización empresarial"],"knowsLanguage":["he","en"],"sameAs":["https://www.linkedin.com/in/liron-bialkovich-2508a286","https://www.youtube.com/@lironbialkovich679","https://subk.co.il/"]},{"@type":"WebSite","@id":"https://l-be.com/#website","url":"https://l-be.com/","name":"L-Be","description":"Consultoría e implementación de sistemas CRM, IA y automatización empresarial para empresas.","inLanguage":"es","publisher":{"@id":"https://l-be.com/#organization"}},{"@type":"WebPage","dateModified":"2026-12-29","@id":"https://l-be.com/gohighlevel#webpage","url":"https://l-be.com/gohighlevel","name":"GoHighLevel (GHL) en Israel","inLanguage":"es","isPartOf":{"@id":"https://l-be.com/#website"},"about":{"@id":"https://l-be.com/#organization"},"author":{"@id":"https://l-be.com/liron-bialkovich#person"},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"L-Be","item":"https://l-be.com/"},{"@type":"ListItem","position":2,"name":"GoHighLevel (GHL) en Israel","item":"https://l-be.com/gohighlevel"}]}},{"@type":"Service","@id":"https://l-be.com/gohighlevel#service","name":"Implementación de GoHighLevel (GHL) en Israel","alternateName":["GHL Israel","HighLevel Israel","Go High Level","Experto en GoHighLevel"],"serviceType":"GoHighLevel implementation, setup and agency onboarding","description":"Implementación de GoHighLevel (GHL) en Israel: el sistema central del negocio, gestionado desde Claude, con agentes de IA y creación de agencias GHL.","provider":{"@id":"https://l-be.com/#organization"},"areaServed":{"@type":"Country","name":"Israel"},"availableLanguage":["he","en"]},{"@type":"FAQPage","@id":"https://l-be.com/gohighlevel#faq","inLanguage":"es","mainEntity":[{"@type":"Question","name":"¿Qué es GoHighLevel (GHL)?","acceptedAnswer":{"@type":"Answer","text":"GoHighLevel es una sola plataforma para gestionar ventas, marketing y atención al cliente: CRM, embudos de venta, bandeja de conversaciones, automatizaciones, agendas, formularios, páginas de aterrizaje y agentes de IA. También se la llama HighLevel y, abreviado, GHL."}},{"@type":"Question","name":"¿GHL es adecuada para negocios en Israel?","acceptedAnswer":{"@type":"Answer","text":"Sí, con adaptaciones. El sistema se construyó para el mercado estadounidense, y por eso hay que configurar bien el hebreo, WhatsApp, la telefonía, el procesamiento de pagos y las facturas. Esa es la parte que hago yo."}},{"@type":"Question","name":"¿Se puede gestionar GHL desde Claude?","acceptedAnswer":{"@type":"Answer","text":"Sí. HighLevel tiene una conexión oficial con Claude (MCP). Una vez conectado, se le pide en hebreo que revise, actualice, prepare o envíe, y trabaja dentro del sistema. Así funciona."}},{"@type":"Question","name":"¿Se puede trabajar con GHL en hebreo?","acceptedAnswer":{"@type":"Answer","text":"Todo lo que ven los clientes se construye en hebreo: formularios, mensajes, páginas y automatizaciones. El idioma de la interfaz de administración depende de lo que HighLevel admita. El detalle está en la guía para trabajar en Israel."}},{"@type":"Question","name":"¿Qué diferencia hay entre una cuenta normal y una cuenta de agencia?","acceptedAnswer":{"@type":"Answer","text":"Una cuenta de agencia gestiona varias subcuentas, una por cada cliente o negocio. Así una agencia puede montar un sistema para cada cliente, duplicar plantillas listas y poner su marca al sistema."}},{"@type":"Question","name":"Ya tengo una cuenta GHL. ¿Puedo recibir ayuda puntual?","acceptedAnswer":{"@type":"Answer","text":"Sí. Se puede empezar con una sesión de unas horas: repasamos el sistema en conjunto y, después, llega un informe final con recomendaciones y un plan de trabajo."}},{"@type":"Question","name":"¿Se puede pasar a GHL desde otro sistema CRM?","acceptedAnswer":{"@type":"Answer","text":"En la mayoría de los casos, sí. En la conversación de especificación se revisa qué datos y procesos se trasladan, y cómo."}},{"@type":"Question","name":"¿Cuánto cuesta?","acceptedAnswer":{"@type":"Answer","text":"La suscripción de HighLevel empieza en 97 dólares al mes, y también hay costes de uso. La explicación completa está en la página Cuánto cuesta GoHighLevel. El precio de la implementación depende del alcance, y por eso no se publica en el sitio. La primera consulta es gratis."}}]}]}</script>
 <meta property="og:site_name" content="L-Be">
 <link rel="alternate" type="text/html" href="/ai-gohighlevel" title="AI MODE: the same page, plain">
 </head>
@@ -66,7 +66,7 @@
       <div class="hero-text">
     <p class="label"><span lang="en" dir="ltr">GoHighLevel</span> en Israel</p>
     <h1 class="display">Implementación de <span lang="en" dir="ltr">GoHighLevel</span> (<span lang="en" dir="ltr">GHL</span>) en Israel, en hebreo</h1>
-    <p class="lead">Monto para los negocios un sistema listo para trabajar, me hago cargo de sistemas existentes y los mejoro, y ayudo a crear agencias <span lang="en" dir="ltr">GHL</span>.</p>
+    <p class="lead"><span lang="en" dir="ltr">GoHighLevel</span> es el sistema central del negocio: clientes, conversaciones, agenda, pagos y marketing en un solo lugar.<br>Yo lo monto y lo conecto a <span lang="en" dir="ltr">Claude</span>, y desde ahí se gestiona el negocio conversando, en hebreo.</p>
     <div class="actions">
       <a class="btn" href="#contact">Primera consulta gratis</a> <a class="link" href="https://calendly.com/subk/intro-call" data-calendly rel="noopener" target="_blank">Reservar una llamada<span class="visually-hidden"> (se abre en una ventana emergente)</span></a>
     </div>
@@ -76,6 +76,27 @@
   </div>
 </section>
 <section class="section on-surface">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="label">La próxima generación de gestión de negocios</p>
+      <h2 class="display">Le dicen a <span lang="en" dir="ltr">Claude</span> qué hace falta, y lo hace en el sistema</h2>
+      <p>En lugar de buscar botones y sacar informes, se habla con el negocio.</p>
+    </div>
+    <figure class="talk">
+      <ol>
+        <li class="me"><b>Ustedes</b><p>¿Qué pasó desde ayer y qué es urgente?</p></li>
+        <li class="ai"><b><span lang="en" dir="ltr">Claude</span></b><p>Entraron 7 leads, y dos siguen sin respuesta: Dana y Avi.<br>Hoy hay 4 reuniones.<br>El presupuesto de Oren lleva seis días abierto.</p></li>
+        <li class="me"><b>Ustedes</b><p>Prepara una respuesta para Dana y Avi, y abre una tarea para que Ron vuelva a contactar a Oren.</p></li>
+        <li class="ai"><b><span lang="en" dir="ltr">Claude</span></b><p>Los dos mensajes están listos para revisar, y la tarea de Ron quedó abierta para hoy.<br>¿Envío los mensajes?</p></li>
+      </ol>
+      <figcaption>Conversación de ejemplo. Los nombres y los números son inventados.</figcaption>
+    </figure>
+    <div class="cta-row">
+      <a class="btn" href="https://l-be.com/es/gohighlevel-claude">Cómo gestionar un negocio desde Claude</a>
+    </div>
+  </div>
+</section>
+<section class="section">
   <div class="wrap">
     <div class="section-head">
       <p class="label">Qué hago yo</p>
@@ -91,7 +112,7 @@
     </div>
   </div>
 </section>
-<section class="section">
+<section class="section on-surface">
   <div class="wrap">
     <div class="section-head">
       <p class="label">Sobre el sistema</p>
@@ -110,7 +131,7 @@
     </ul>
   </div>
 </section>
-<section class="section on-surface">
+<section class="section">
   <div class="wrap">
     <div class="section-head">
       <p class="label"><span lang="en" dir="ltr">GHL</span> en Israel</p>
@@ -129,7 +150,7 @@
     </div>
   </div>
 </section>
-<section class="section">
+<section class="section on-surface">
   <div class="wrap">
     <div class="section-head">
       <p class="label">Cómo empezar</p>
@@ -145,7 +166,7 @@
     </div>
   </div>
 </section>
-<section class="section on-surface">
+<section class="section">
   <div class="wrap">
     <div class="section-head">
       <p class="label">Preguntas frecuentes</p>
@@ -156,6 +177,8 @@
 <p>GoHighLevel es una sola plataforma para gestionar ventas, marketing y atención al cliente: CRM, embudos de venta, bandeja de conversaciones, automatizaciones, agendas, formularios, páginas de aterrizaje y agentes de IA.<br>También se la llama HighLevel y, abreviado, GHL.</p>
 <h3>¿GHL es adecuada para negocios en Israel?</h3>
 <p>Sí, con adaptaciones.<br>El sistema se construyó para el mercado estadounidense, y por eso hay que configurar bien el hebreo, WhatsApp, la telefonía, el procesamiento de pagos y las facturas.<br>Esa es la parte que hago yo.</p>
+<h3>¿Se puede gestionar GHL desde Claude?</h3>
+<p>Sí.<br>HighLevel tiene una conexión oficial con Claude (MCP).<br>Una vez conectado, se le pide en hebreo que revise, actualice, prepare o envíe, y trabaja dentro del sistema.<br><a href="https://l-be.com/es/gohighlevel-claude">Así funciona</a>.</p>
 <h3>¿Se puede trabajar con GHL en hebreo?</h3>
 <p>Todo lo que ven los clientes se construye en hebreo: formularios, mensajes, páginas y automatizaciones.<br>El idioma de la interfaz de administración depende de lo que HighLevel admita.<br>El detalle está en <a href="https://l-be.com/es/gohighlevel-whatsapp">la guía para trabajar en Israel</a>.</p>
 <h3>¿Qué diferencia hay entre una cuenta normal y una cuenta de agencia?</h3>
@@ -200,14 +223,15 @@
       <p class="label">Más sobre GHL</p>
       <h2 class="display">Seguir leyendo sobre <span lang="en" dir="ltr">GoHighLevel</span></h2>
     </div>
-    <ul class="changes five">
+    <ul class="changes three">
+      <li><b><a href="https://l-be.com/es/gohighlevel-claude">Gestionar el negocio desde Claude</a></b><span>Qué se puede pedir, cómo está conectado y quién decide.</span></li>
       <li><b><a href="https://l-be.com/es/gohighlevel-ai">Un sistema con diez agentes de IA</a></b><span>Un producto listo para negocios que quieren empezar a trabajar.</span></li>
       <li><b><a href="https://l-be.com/es/gohighlevel-transfer">Traspaso de un sistema existente</a></b><span>Qué se traspasa, qué se vuelve a configurar y cómo hacerlo de forma ordenada.</span></li>
       <li><b><a href="https://l-be.com/es/gohighlevel-agency">Montar una agencia GHL</a></b><span>Planes, puesta en marcha y soporte para quienes quieren su propia agencia.</span></li>
       <li><b><a href="https://l-be.com/es/gohighlevel-pricing">Cuánto cuesta GoHighLevel</a></b><span>Los planes, los complementos y los costes de uso.</span></li>
       <li><b><a href="https://l-be.com/es/gohighlevel-whatsapp">WhatsApp, teléfono y hebreo</a></b><span>La guía para trabajar con GoHighLevel en Israel.</span></li>
     </ul>
-    <p class="scores-note"><span lang="en" dir="ltr">GoHighLevel</span> y <span lang="en" dir="ltr">HighLevel</span> son marcas comerciales de <span lang="en" dir="ltr">HighLevel Inc.</span> Esta página no es un sitio oficial de la empresa.</p>
+    <p class="scores-note"><span lang="en" dir="ltr">GoHighLevel</span> y <span lang="en" dir="ltr">HighLevel</span> son marcas de <span lang="en" dir="ltr">HighLevel Inc.</span>, y el nombre <span lang="en" dir="ltr">Claude</span> es una marca de <span lang="en" dir="ltr">Anthropic</span>. Esta página no es un sitio oficial de estas empresas.</p>
   </div>
 </section>
 </main>
@@ -277,11 +301,11 @@
       <a href="/es/gohighlevel" hreflang="es" lang="es" translate="no" aria-current="true">Español</a>
     </nav>
 </dialog>
-<script src="/es/site.js?v=d09541f6" defer></script>
-<script src="/es/a11y.js?v=d09541f6" defer></script>
-<script src="/es/guard.js?v=d09541f6" defer></script>
-<script src="/es/later.js?v=d09541f6" defer></script>
-<script src="/es/agent.js?v=d09541f6" defer></script>
-<script src="/es/lead.js?v=d09541f6" defer></script>
+<script src="/es/site.js?v=00cc8510" defer></script>
+<script src="/es/a11y.js?v=00cc8510" defer></script>
+<script src="/es/guard.js?v=00cc8510" defer></script>
+<script src="/es/later.js?v=00cc8510" defer></script>
+<script src="/es/agent.js?v=00cc8510" defer></script>
+<script src="/es/lead.js?v=00cc8510" defer></script>
 </body>
 </html>

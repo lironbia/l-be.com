@@ -1251,11 +1251,27 @@ GoHighLevel en Israel
 
 # Implementación de GoHighLevel (GHL) en Israel, en hebreo
 
-Monto para los negocios un sistema listo para trabajar, me hago cargo de sistemas existentes y los mejoro, y ayudo a crear agencias GHL.
+GoHighLevel es el sistema central del negocio: clientes, conversaciones, agenda, pagos y marketing en un solo lugar. Yo lo monto y lo conecto a Claude, y desde ahí se gestiona el negocio conversando, en hebreo.
 
 Primera consulta gratis (https://l-be.com/es/#contact) Reservar una llamada (https://calendly.com/subk/intro-call)
 [Imagen: Ilustración: una escalera de cubos de colores que sube de izquierda a derecha, ocho peldaños]
 
+La próxima generación de gestión de negocios
+
+# Le dicen a Claude qué hace falta, y lo hace en el sistema
+
+En lugar de buscar botones y sacar informes, se habla con el negocio.
+
+- Ustedes ¿Qué pasó desde ayer y qué es urgente?
+
+- Claude Entraron 7 leads, y dos siguen sin respuesta: Dana y Avi. Hoy hay 4 reuniones. El presupuesto de Oren lleva seis días abierto.
+
+- Ustedes Prepara una respuesta para Dana y Avi, y abre una tarea para que Ron vuelva a contactar a Oren.
+
+- Claude Los dos mensajes están listos para revisar, y la tarea de Ron quedó abierta para hoy. ¿Envío los mensajes?
+
+Conversación de ejemplo. Los nombres y los números son inventados.
+Cómo gestionar un negocio desde Claude (https://l-be.com/es/gohighlevel-claude)
 Qué hago yo
 
 # Tres caminos, según quiénes sean
@@ -1343,6 +1359,10 @@ GoHighLevel es una sola plataforma para gestionar ventas, marketing y atención 
 
 Sí, con adaptaciones. El sistema se construyó para el mercado estadounidense, y por eso hay que configurar bien el hebreo, WhatsApp, la telefonía, el procesamiento de pagos y las facturas. Esa es la parte que hago yo.
 
+# ¿Se puede gestionar GHL desde Claude?
+
+Sí. HighLevel tiene una conexión oficial con Claude (MCP). Una vez conectado, se le pide en hebreo que revise, actualice, prepare o envíe, y trabaja dentro del sistema. Así funciona (https://l-be.com/es/gohighlevel-claude).
+
 # ¿Se puede trabajar con GHL en hebreo?
 
 Todo lo que ven los clientes se construye en hebreo: formularios, mensajes, páginas y automatizaciones. El idioma de la interfaz de administración depende de lo que HighLevel admita. El detalle está en la guía para trabajar en Israel (https://l-be.com/es/gohighlevel-whatsapp).
@@ -1375,6 +1395,8 @@ Más sobre GHL
 
 # Seguir leyendo sobre GoHighLevel
 
+- Gestionar el negocio desde Claude (https://l-be.com/es/gohighlevel-claude) Qué se puede pedir, cómo está conectado y quién decide.
+
 - Un sistema con diez agentes de IA (https://l-be.com/es/gohighlevel-ai) Un producto listo para negocios que quieren empezar a trabajar.
 
 - Traspaso de un sistema existente (https://l-be.com/es/gohighlevel-transfer) Qué se traspasa, qué se vuelve a configurar y cómo hacerlo de forma ordenada.
@@ -1385,7 +1407,196 @@ Más sobre GHL
 
 - WhatsApp, teléfono y hebreo (https://l-be.com/es/gohighlevel-whatsapp) La guía para trabajar con GoHighLevel en Israel.
 
-GoHighLevel y HighLevel son marcas comerciales de HighLevel Inc. Esta página no es un sitio oficial de la empresa.
+GoHighLevel y HighLevel son marcas de HighLevel Inc., y el nombre Claude es una marca de Anthropic. Esta página no es un sitio oficial de estas empresas.
+
+=== https://l-be.com/es/gohighlevel-claude ===
+GoHighLevel en Israel (https://l-be.com/es/gohighlevel)
+
+# Gestionar todo el negocio conversando con Claude
+
+Todo el negocio está en un solo sistema, GoHighLevel. Claude está conectado a él, y ustedes simplemente le dicen qué hace falta: revisar, actualizar, preparar, enviar. En hebreo, sin buscar botones.
+
+Primera consulta gratis (https://l-be.com/es/#contact) Reservar una llamada (https://calendly.com/subk/intro-call)
+La idea
+
+# Un sistema que lo contiene todo, y una conversación que lo maneja
+
+- GoHighLevel sostiene el negocio Clientes, conversaciones, oportunidades, reuniones y pagos están en un solo lugar. Es el sistema central, y todo se apoya en él.
+
+- Claude entiende y ejecuta Se le escribe en hebreo corriente. Busca, resume, actualiza y prepara, directamente dentro de su sistema.
+
+- Las automatizaciones siguen solas Aunque nadie esté hablando con Claude, el sistema trabaja: salen mensajes, se envían recordatorios y los agentes de IA responden.
+
+Así se ve
+
+# Una mañana en el negocio, en tres mensajes
+
+Sin abrir informes y sin pasar de una pantalla a otra.
+
+- Ustedes ¿Qué pasó desde ayer y qué es urgente?
+
+- Claude Entraron 7 leads, y dos siguen sin respuesta: Dana y Avi. Hoy hay 4 reuniones. El presupuesto de Oren lleva seis días abierto.
+
+- Ustedes Prepara una respuesta para Dana y Avi, y abre una tarea para que Ron vuelva a contactar a Oren.
+
+- Claude Los dos mensajes están listos para revisar, y la tarea de Ron quedó abierta para hoy. ¿Envío los mensajes?
+
+- Ustedes Sí.
+
+- Claude Enviados, y registrados en la ficha de cada cliente.
+
+Conversación de ejemplo. Los nombres y los números son inventados.
+Qué se puede pedir
+
+# Cada área del negocio, desde el mismo lugar
+
+-
+# Leads y ventas
+Busca clientes y oportunidades, actualiza etapas, añade notas y abre tareas.
+¿Qué oportunidades llevan una semana sin moverse, y cuál fue el último contacto?
+
+-
+# Conversaciones y servicio
+Lee y resume conversaciones, prepara respuestas y las envía o programa después de que ustedes las aprueben.
+¿Quién lleva más de un día esperando respuesta?
+
+-
+# Agenda y reuniones
+Revisa horarios libres, agenda y actualiza reuniones y bloquea horas.
+Busca una hora libre el martes y agenda con Yael.
+
+-
+# Presupuestos y pagos
+Prepara presupuestos y solicitudes de pago, envía documentos para firmar y revisa qué se pagó.
+¿Quién recibió un presupuesto este mes y todavía no pagó?
+
+-
+# Marketing y campañas
+Prepara y programa correos y publicaciones, y trae los datos de los anuncios.
+¿Qué campaña trajo más leads este mes, y a qué coste?
+
+-
+# Procesos y automatizaciones
+Convierte una descripción en palabras en un borrador de automatización, y revisa por qué falló un paso.
+Cuando entre un lead, etiquétalo, espera dos días y envía un recordatorio. Prepara un borrador, sin publicar.
+
+Según la lista oficial de capacidades de HighLevel  (https://help.gohighlevel.com/support/solutions/articles/155000009917), al 29 de diciembre de 2026. La conexión con Claude tiene cientos de operaciones y sigue creciendo.
+
+Primera consulta gratis (https://l-be.com/es/#contact) Reservar una llamada (https://calendly.com/subk/intro-call)
+Qué cambia
+
+# Las mismas tareas, mucho menos trabajo
+
+Cómo son las tareas de gestión antes y después de conectar Claude
+La tareaHasta hoyDesde Claude
+
+Resumen semanalExportar datos, ordenarlos en una hoja de cálculo y redactarPedir un resumen y seguir preguntando hasta entender
+
+Preparar una reuniónBuscar qué se acordó, en varios lugaresRecibir el historial del cliente en pocas líneas
+
+Un lead olvidadoDescubrirlo por casualidadPreguntar quién sigue sin respuesta
+
+Cambiar un procesoEsperar a quien sabe construirloDescribirlo en palabras y recibir un borrador para revisar
+
+Una persona nueva en el equipoAprende dónde está cada botón, en inglésPregunta en hebreo y recibe la respuesta desde el sistema
+
+Control
+
+# Claude propone y ejecuta. Ustedes deciden.
+
+- Ustedes eligen qué está abierto Al conectar, se marca a qué cuenta entra Claude y qué permisos recibe. Se puede empezar solo con lectura.
+
+- Aprueban antes de que salga Se puede configurar que Claude pida aprobación antes de actuar en el sistema. HighLevel también tiene una comprobación adicional antes de acciones sensibles o irreversibles.
+
+- Cada persona con su acceso Cada integrante del equipo se conecta con su propio usuario, y recibe solo lo que tiene permitido ver y hacer en el sistema.
+
+- Se desconecta en cualquier momento El acceso de Claude se puede revisar y revocar desde la cuenta, sin tocar el sistema en sí.
+
+Y no solo GoHighLevel
+
+# También el correo, la agenda y los documentos en la misma conversación
+
+A Claude se le pueden conectar más sistemas, así que una sola pregunta puede recorrerlos todos. Por ejemplo:
+
+Prepárame para la reunión de las 14:00: el historial del sistema, el último correo y el presupuesto de la carpeta.
+
+Cómo empezar
+
+# Cuatro pasos, y se empieza a hablar con el negocio
+
+- Ordenar la base Etapas, campos y procesos claros. Claude es tan bueno como la información que recibe.
+
+- Conectar Conecto Claude al sistema, con los permisos que acordamos, y pruebo cada acción.
+
+- Enseñarle el negocio Cómo hablan, qué es urgente para ustedes y qué no se debe hacer sin aprobación.
+
+- Empezar a trabajar El equipo recibe formación y peticiones preparadas para cada puesto, y yo sigo acompañando.
+
+Preguntas frecuentes
+
+# Preguntas y respuestas sobre GoHighLevel y Claude
+
+# ¿Qué es MCP?
+
+MCP es un estándar abierto que permite a la IA trabajar dentro de otros sistemas, y no solo hablar de ellos. HighLevel creó una conexión oficial de este tipo con Claude, y por eso puede leer y actualizar la información de su sistema.
+
+# ¿De verdad se puede hacer todo desde Claude?
+
+Casi todo lo que se hace en el día a día. HighLevel publica una lista de las operaciones admitidas  (https://help.gohighlevel.com/support/solutions/articles/155000009917), desde leads y conversaciones hasta campañas y automatizaciones. Las páginas de aterrizaje y los embudos se siguen construyendo en el propio sistema, y las facturas fiscales se emiten en un sistema israelí.
+
+# ¿Funciona en hebreo?
+
+Sí. Se le escribe a Claude en hebreo y responde en hebreo. También es una buena solución para quien hasta hoy se quedaba atascado por la interfaz de gestión en inglés.
+
+# ¿Qué plan de Claude hace falta?
+
+Según Anthropic, este tipo de conexiones está disponible en todos los planes  (https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp). En el plan gratuito se puede conectar un sistema. Para el trabajo diario de un equipo conviene un plan de pago, que es independiente de la suscripción de GoHighLevel.
+
+# ¿Claude puede equivocarse?
+
+Sí, como cualquier IA. Por eso se empieza con lectura y resúmenes, y todo lo que llega a un cliente, borra o cobra pasa por su aprobación.
+
+# ¿Qué pasa cuando nadie habla con Claude?
+
+El sistema sigue trabajando. Lo que tiene que ocurrir solo lo hacen las automatizaciones y los agentes de IA dentro de GoHighLevel (https://l-be.com/es/gohighlevel-ai). Claude es el lugar donde se gestiona, se pregunta y se cambia.
+
+# ¿Y la privacidad de los clientes?
+
+Para responder, Claude recibe la información necesaria para la petición. Por eso se le abre solo lo que hace falta, se revisan los ajustes de privacidad del plan y se actualiza la política de privacidad del negocio.
+
+# Ya tengo GoHighLevel. ¿Se puede solo conectar?
+
+Sí. Se repasa el sistema, se ordena lo que estorba y se conecta. No hace falta empezar de cero.
+
+# ¿Tiene que ser Claude?
+
+No. HighLevel también tiene conexión con ChatGPT y otras herramientas. Yo lo monto con Claude.
+
+GoHighLevel
+
+# ¿Qué le pedirían a su negocio?
+
+Escríbanme lo primero que querrían preguntar o pedir. Les responderé cómo se vería en su negocio.
+
+Reservar una llamada (https://calendly.com/subk/intro-call) Mi portafolio (https://l-be.com/en/portfolio) LinkedIn  (https://www.linkedin.com/in/liron-bialkovich-2508a286)
+
+Más sobre GHL
+
+# Seguir leyendo sobre GoHighLevel
+
+- GoHighLevel en Israel (https://l-be.com/es/gohighlevel) Qué es el sistema, para quién es adecuado y qué hay que adaptar para Israel.
+
+- Un sistema con diez agentes de IA (https://l-be.com/es/gohighlevel-ai) Un producto listo para negocios que quieren empezar a trabajar.
+
+- Traspaso de un sistema existente (https://l-be.com/es/gohighlevel-transfer) Qué se traspasa, qué se vuelve a configurar y cómo hacerlo de forma ordenada.
+
+- Montar una agencia GHL (https://l-be.com/es/gohighlevel-agency) Planes, puesta en marcha y soporte para quienes quieren su propia agencia.
+
+- Cuánto cuesta GoHighLevel (https://l-be.com/es/gohighlevel-pricing) Los planes, los complementos y los costes de uso.
+
+- WhatsApp, teléfono y hebreo (https://l-be.com/es/gohighlevel-whatsapp) La guía para trabajar con GoHighLevel en Israel.
+
+GoHighLevel y HighLevel son marcas de HighLevel Inc., y el nombre Claude es una marca de Anthropic. Esta página no es un sitio oficial de estas empresas.
 
 === https://l-be.com/es/gohighlevel-ai ===
 GoHighLevel en Israel (https://l-be.com/es/gohighlevel)
@@ -1484,9 +1695,21 @@ Cuántos leads entraron, cuántos se cerraron y qué está pendiente de atender.
 Ayuda a definir indicadores y objetivos en cada nivel, y hace seguimiento de su cumplimiento.
 Un objetivo que empieza a retrasarse aparece antes de fin de mes, y no después.
 
+Y dónde entran ustedes
+
+# Los agentes trabajan. Ustedes gestionan desde Claude.
+
+¿Quieren saber qué pasa, cambiar algo o pedir una tarea nueva? Se lo escriben a Claude, y lo hace en el sistema.
+
+Resúmeme la semana: cuántos leads entraron, quién sigue esperando respuesta y dónde nos atascamos.
+
+Todo lo que se le puede pedir a Claude (https://l-be.com/es/gohighlevel-claude)
+
 Incluido en el sistema
 
 # Y alrededor de los agentes, un sistema completo de marketing y ventas
+
+- Conexión con Claude, para gestionar el sistema conversando
 
 - Captación de leads desde todas las fuentes de información del negocio
 
@@ -1572,6 +1795,8 @@ Más sobre GHL
 
 - GoHighLevel en Israel (https://l-be.com/es/gohighlevel) Qué es el sistema, para quién es adecuado y qué hay que adaptar para Israel.
 
+- Gestionar el negocio desde Claude (https://l-be.com/es/gohighlevel-claude) Qué se puede pedir, cómo está conectado y quién decide.
+
 - Traspaso de un sistema existente (https://l-be.com/es/gohighlevel-transfer) Qué se traspasa, qué se vuelve a configurar y cómo hacerlo de forma ordenada.
 
 - Montar una agencia GHL (https://l-be.com/es/gohighlevel-agency) Planes, puesta en marcha y soporte para quienes quieren su propia agencia.
@@ -1580,7 +1805,7 @@ Más sobre GHL
 
 - WhatsApp, teléfono y hebreo (https://l-be.com/es/gohighlevel-whatsapp) La guía para trabajar con GoHighLevel en Israel.
 
-GoHighLevel y HighLevel son marcas comerciales de HighLevel Inc. Esta página no es un sitio oficial de la empresa.
+GoHighLevel y HighLevel son marcas de HighLevel Inc., y el nombre Claude es una marca de Anthropic. Esta página no es un sitio oficial de estas empresas.
 
 === https://l-be.com/es/gohighlevel-transfer ===
 GoHighLevel en Israel (https://l-be.com/es/gohighlevel)
@@ -1609,7 +1834,7 @@ Quien conoce su sistema es también quien les responde. Sin formularios de sopor
 - Mejora
 
 # Los procesos que faltan, y orden en lo que ya existe
-Se construyen las automatizaciones que faltan, se arregla lo que se ha roto, se conectan sistemas externos y se añaden agentes de IA.
+Se construyen las automatizaciones que faltan, se arregla lo que se rompió, se añaden agentes de IA y se conecta el sistema a Claude, para gestionarlo conversando.
 
 - Mantenimiento
 
@@ -1700,6 +1925,8 @@ Más sobre GHL
 
 - GoHighLevel en Israel (https://l-be.com/es/gohighlevel) Qué es el sistema, para quién es adecuado y qué hay que adaptar para Israel.
 
+- Gestionar el negocio desde Claude (https://l-be.com/es/gohighlevel-claude) Qué se puede pedir, cómo está conectado y quién decide.
+
 - Un sistema con diez agentes de IA (https://l-be.com/es/gohighlevel-ai) Un producto listo para negocios que quieren empezar a trabajar.
 
 - Montar una agencia GHL (https://l-be.com/es/gohighlevel-agency) Planes, puesta en marcha y soporte para quienes quieren su propia agencia.
@@ -1708,7 +1935,7 @@ Más sobre GHL
 
 - WhatsApp, teléfono y hebreo (https://l-be.com/es/gohighlevel-whatsapp) La guía para trabajar con GoHighLevel en Israel.
 
-GoHighLevel y HighLevel son marcas comerciales de HighLevel Inc. Esta página no es un sitio oficial de la empresa.
+GoHighLevel y HighLevel son marcas de HighLevel Inc., y el nombre Claude es una marca de Anthropic. Esta página no es un sitio oficial de estas empresas.
 
 === https://l-be.com/es/gohighlevel-agency ===
 GoHighLevel en Israel (https://l-be.com/es/gohighlevel)
@@ -1816,6 +2043,10 @@ Un modo en el que se vende el sistema como suscripción bajo su propia marca: el
 
 Es un punto que se comprueba antes de pagar el plan. El cobro integrado se construyó en torno a Stripe, y HighLevel abrió la opción de conectar también otros proveedores de pago, pero no todos son compatibles. Hasta entonces, se puede cobrar con el procesamiento de pagos que ya tengan.
 
+# ¿Se puede gestionar la agencia desde Claude?
+
+Sí. Se conecta Claude a las subcuentas elegidas, y se le pide que revise, actualice y prepare. HighLevel está habilitando de forma gradual una sola conexión para varias cuentas, así que hay que comprobar si ya está disponible para ustedes. Qué se puede pedir (https://l-be.com/es/gohighlevel-claude).
+
 # ¿Hay que saber programar?
 
 No. Hacen falta orden, paciencia y comprensión de los procesos de venta y de servicio. El conocimiento técnico ayuda en las conexiones con sistemas externos, y ahí pueden contar conmigo.
@@ -1838,6 +2069,8 @@ Más sobre GHL
 
 - GoHighLevel en Israel (https://l-be.com/es/gohighlevel) Qué es el sistema, para quién es adecuado y qué hay que adaptar para Israel.
 
+- Gestionar el negocio desde Claude (https://l-be.com/es/gohighlevel-claude) Qué se puede pedir, cómo está conectado y quién decide.
+
 - Un sistema con diez agentes de IA (https://l-be.com/es/gohighlevel-ai) Un producto listo para negocios que quieren empezar a trabajar.
 
 - Traspaso de un sistema existente (https://l-be.com/es/gohighlevel-transfer) Qué se traspasa, qué se vuelve a configurar y cómo hacerlo de forma ordenada.
@@ -1846,7 +2079,7 @@ Más sobre GHL
 
 - WhatsApp, teléfono y hebreo (https://l-be.com/es/gohighlevel-whatsapp) La guía para trabajar con GoHighLevel en Israel.
 
-GoHighLevel y HighLevel son marcas comerciales de HighLevel Inc. Esta página no es un sitio oficial de la empresa.
+GoHighLevel y HighLevel son marcas de HighLevel Inc., y el nombre Claude es una marca de Anthropic. Esta página no es un sitio oficial de estas empresas.
 
 === https://l-be.com/es/gohighlevel-pricing ===
 GoHighLevel en Israel (https://l-be.com/es/gohighlevel)
@@ -1971,6 +2204,8 @@ Más sobre GHL
 
 - GoHighLevel en Israel (https://l-be.com/es/gohighlevel) Qué es el sistema, para quién es adecuado y qué hay que adaptar para Israel.
 
+- Gestionar el negocio desde Claude (https://l-be.com/es/gohighlevel-claude) Qué se puede pedir, cómo está conectado y quién decide.
+
 - Un sistema con diez agentes de IA (https://l-be.com/es/gohighlevel-ai) Un producto listo para negocios que quieren empezar a trabajar.
 
 - Traspaso de un sistema existente (https://l-be.com/es/gohighlevel-transfer) Qué se traspasa, qué se vuelve a configurar y cómo hacerlo de forma ordenada.
@@ -1979,7 +2214,7 @@ Más sobre GHL
 
 - WhatsApp, teléfono y hebreo (https://l-be.com/es/gohighlevel-whatsapp) La guía para trabajar con GoHighLevel en Israel.
 
-GoHighLevel y HighLevel son marcas comerciales de HighLevel Inc. Esta página no es un sitio oficial de la empresa.
+GoHighLevel y HighLevel son marcas de HighLevel Inc., y el nombre Claude es una marca de Anthropic. Esta página no es un sitio oficial de estas empresas.
 
 === https://l-be.com/es/gohighlevel-whatsapp ===
 GoHighLevel en Israel (https://l-be.com/es/gohighlevel)
@@ -2084,7 +2319,7 @@ Sí. El agente responde desde la misma bandeja de conversaciones, y pasa la conv
 
 # ¿Existe una interfaz de GoHighLevel en hebreo?
 
-No he encontrado soporte oficial para una interfaz de administración en hebreo. Hay complementos de otras empresas que traducen el menú. Lo que ven los clientes se construye en hebreo en cualquier caso.
+No encontré soporte oficial para una interfaz de gestión en hebreo. Hay complementos de otras empresas que traducen el menú. Lo que ven los clientes se construye en hebreo en cualquier caso. Y hay otra vía: gestionar el sistema desde Claude (https://l-be.com/es/gohighlevel-claude), en hebreo.
 
 GoHighLevel
 
@@ -2100,6 +2335,8 @@ Más sobre GHL
 
 - GoHighLevel en Israel (https://l-be.com/es/gohighlevel) Qué es el sistema, para quién es adecuado y qué hay que adaptar para Israel.
 
+- Gestionar el negocio desde Claude (https://l-be.com/es/gohighlevel-claude) Qué se puede pedir, cómo está conectado y quién decide.
+
 - Un sistema con diez agentes de IA (https://l-be.com/es/gohighlevel-ai) Un producto listo para negocios que quieren empezar a trabajar.
 
 - Traspaso de un sistema existente (https://l-be.com/es/gohighlevel-transfer) Qué se traspasa, qué se vuelve a configurar y cómo hacerlo de forma ordenada.
@@ -2108,4 +2345,4 @@ Más sobre GHL
 
 - Cuánto cuesta GoHighLevel (https://l-be.com/es/gohighlevel-pricing) Los planes, los complementos y los costes de uso.
 
-GoHighLevel y HighLevel son marcas comerciales de HighLevel Inc. Esta página no es un sitio oficial de la empresa.
+GoHighLevel y HighLevel son marcas de HighLevel Inc., y el nombre Claude es una marca de Anthropic. Esta página no es un sitio oficial de estas empresas.

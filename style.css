@@ -796,3 +796,18 @@ html.a11y-big .matrix { -webkit-mask-image: none; mask-image: none; }
 html.a11y-big .steps.four { grid-template-columns: minmax(0, 1fr); }
 @media (max-width: 56rem) { .steps.four { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 46rem) { .steps.four { grid-template-columns: minmax(0, 1fr); } }
+
+/* A sample conversation with Claude, and the requests people can type */
+.talk { margin: 0; width: 100%; max-width: 46rem; }
+.talk ol { display: grid; gap: 0.875rem; margin: 0; padding: 0; list-style: none; }
+.talk li { display: grid; gap: 0.25rem; width: fit-content; max-width: 88%; padding: 0.875rem 1.25rem; border: var(--rule); }
+.talk li b { font-size: 0.875rem; }
+.talk .me { background: var(--ink); color: var(--on-ink); }
+.talk .ai { justify-self: end; background: var(--surface); box-shadow: 5px 5px 0 var(--sky-2); }
+.on-surface .talk .ai { background: var(--paper); }
+.talk figcaption { margin-top: 1.25rem; font-size: 0.9375rem; color: var(--ink-soft); }
+.offer .ask { margin-top: 0.25rem; padding: 0.75rem 1rem; background: var(--ink); color: var(--on-ink); font-size: 1rem; }
+.ask.big { width: fit-content; max-width: 46rem; padding: 1.25rem 1.5rem; background: var(--ink); color: var(--on-ink); font-size: 1.1875rem; font-weight: 600; box-shadow: 6px 6px 0 var(--sky-2); }
+.data-table.words td:nth-child(2) { font-weight: 400; white-space: normal; color: var(--ink-soft); }
+.data-table.words td:nth-child(3) { font-weight: 600; }
+@media (max-width: 46rem) { .talk li { max-width: 100%; } }
