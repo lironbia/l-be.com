@@ -654,7 +654,6 @@ Con sinceridad
 
 - Si se quiere instalar por cuenta propia y arreglárselas sin ayuda. En esta etapa, L-Be construye junto a ti.
 
-
 Preguntas frecuentes
 
 # Preguntas y respuestas sobre L-Be
@@ -1252,11 +1251,36 @@ GoHighLevel en Israel
 
 # Implementación de GoHighLevel (GHL) en Israel, en hebreo
 
-Tengo mi propia agencia GoHighLevel. Abro para las empresas un sistema listo para trabajar, acompaño a quienes emprenden y ya trabajan con GHL, y ayudo a las agencias a montar su propia agencia GHL.
+Aviso de transparencia:  soy afiliado independiente de HighLevel. Si se registran a través de un enlace mío, recibo una comisión de HighLevel.
+
+Tengo mi propia agencia GoHighLevel. Abro para las empresas un sistema listo para trabajar, recibo sistemas existentes y los mejoro, y ayudo a montar agencias GHL.
 
 Primera consulta gratis (https://l-be.com/es/#contact) Reservar una llamada (https://calendly.com/subk/intro-call)
 [Imagen: Ilustración: una escalera de cubos de colores que sube de izquierda a derecha, ocho peldaños]
 
+Qué hago yo
+
+# Tres caminos, según quiénes sean
+
+- Para negocios que empiezan
+
+# Un sistema GHL listo, con agentes de IA
+Abro para el negocio un sistema bajo mi agencia, con los canales de conversación, los procesos y los agentes de IA ya dentro. El equipo recibe formación, y yo me quedo para acompañar.
+Qué incluye el sistema (https://l-be.com/es/gohighlevel-ai)
+
+- Para quienes ya trabajan con GHL
+
+# Traspaso a mi agencia, orden y mantenimiento
+¿El sistema ya existe, pero es demasiado caro, no tiene mantenimiento o no funciona como debería? Se puede traspasar a mi agencia, y también se puede recibir servicio sin traspasarlo.
+Cómo se traspasa un sistema (https://l-be.com/es/gohighlevel-transfer)
+
+- Para quienes quieren una agencia
+
+# Montar su propia agencia GHL
+Monto con ustedes una agencia desde cero: cuenta de agencia, subcuentas (Sub-accounts), plantillas para duplicar (Snapshots) y la marca con el nombre de la agencia (White Label). Y después de la puesta en marcha, soporte en hebreo.
+Cómo se monta una agencia (https://l-be.com/es/gohighlevel-agency)
+
+Primera consulta gratis (https://l-be.com/es/#contact) Reservar una llamada (https://calendly.com/subk/intro-call)
 Sobre el sistema
 
 # ¿Qué es GoHighLevel?
@@ -1279,26 +1303,6 @@ GoHighLevel, también llamada HighLevel o, abreviado, GHL, es una sola plataform
 
 - Informes y paneles de indicadores
 
-Qué hago yo
-
-# Tres caminos, según quiénes sean
-
-- Para empresas y negocios
-
-# Un sistema GHL listo para trabajar
-Abro para el negocio un sistema bajo mi agencia, especifico los procesos y lo monto todo: embudos de venta, automatizaciones, WhatsApp, agendas y formularios. El equipo recibe formación, y yo me quedo para acompañar.
-
-- Para quienes emprenden y ya trabajan con GHL
-
-# Orden, automatizaciones e IA en un sistema existente
-¿El sistema ya existe, pero no funciona como debería? Lo ordeno, construyo las automatizaciones que faltan, conecto sistemas externos y añado agentes de IA.
-
-- Para agencias
-
-# Montar su propia agencia GHL
-Monto con ustedes una agencia desde cero: cuenta de agencia, subcuentas (Sub-accounts) para los clientes, plantillas listas para duplicar (Snapshots) y la marca del sistema con el nombre de la agencia (White Label). Para quien quiera vender el sistema como producto, también SaaS Mode.
-
-Primera consulta gratis (https://l-be.com/es/#contact) Reservar una llamada (https://calendly.com/subk/intro-call)
 GHL en Israel
 
 # Qué conviene saber antes de implementar GHL en Israel
@@ -1314,6 +1318,8 @@ El sistema se construyó para el mercado estadounidense, y por eso implementarlo
 - Procesamiento de pagos y facturas Se conecta con los sistemas israelíes con los que el negocio ya trabaja.
 
 - Zona horaria, moneda e idioma Se configuran de antemano en cada cuenta, para que las agendas, los precios y los mensajes sean correctos.
+
+El detalle completo: WhatsApp, teléfono y hebreo en GoHighLevel (https://l-be.com/es/gohighlevel-whatsapp).
 
 Cómo empezar
 
@@ -1341,7 +1347,7 @@ Sí, con adaptaciones. El sistema se construyó para el mercado estadounidense, 
 
 # ¿Se puede trabajar con GHL en hebreo?
 
-Todo lo que ven los clientes se construye en hebreo: formularios, mensajes, páginas y automatizaciones. El idioma de la interfaz de administración depende de lo que HighLevel admita.
+Todo lo que ven los clientes se construye en hebreo: formularios, mensajes, páginas y automatizaciones. El idioma de la interfaz de administración depende de lo que HighLevel admita. El detalle está en la guía para trabajar en Israel (https://l-be.com/es/gohighlevel-whatsapp).
 
 # ¿Qué diferencia hay entre una cuenta normal y una cuenta de agencia?
 
@@ -1357,9 +1363,7 @@ En la mayoría de los casos, sí. En la conversación de especificación se revi
 
 # ¿Cuánto cuesta?
 
-El precio depende del alcance de la implementación, y por eso no se publica en el sitio. La primera consulta es gratis.
-
-Ver los precios de las suscripciones en el sitio de GoHighLevel  (https://www.gohighlevel.com/pricing)
+La suscripción de HighLevel empieza en 97 dólares al mes, y también hay costes de uso. La explicación completa está en la página Cuánto cuesta GoHighLevel (https://l-be.com/es/gohighlevel-pricing). El precio de la implementación depende del alcance, y por eso no se publica en el sitio. La primera consulta es gratis.
 
 GoHighLevel
 
@@ -1368,5 +1372,760 @@ GoHighLevel
 Unas palabras sobre el negocio o sobre la agencia, y les responderé. También pueden reservar una llamada directamente en mi agenda.
 
 Reservar una llamada (https://calendly.com/subk/intro-call) Mi portafolio (https://l-be.com/en/portfolio) LinkedIn  (https://www.linkedin.com/in/liron-bialkovich-2508a286)
+
+Más sobre GHL
+
+# Seguir leyendo sobre GoHighLevel
+
+- Un sistema con diez agentes de IA (https://l-be.com/es/gohighlevel-ai) Un producto listo para negocios que quieren empezar a trabajar.
+
+- Traspaso de un sistema existente (https://l-be.com/es/gohighlevel-transfer) Qué se traspasa, qué se vuelve a configurar y cómo hacerlo de forma ordenada.
+
+- Montar una agencia GHL (https://l-be.com/es/gohighlevel-agency) Planes, puesta en marcha y soporte para quienes quieren su propia agencia.
+
+- Cuánto cuesta GoHighLevel (https://l-be.com/es/gohighlevel-pricing) Los planes, los complementos y los costes de uso.
+
+- WhatsApp, teléfono y hebreo (https://l-be.com/es/gohighlevel-whatsapp) La guía para trabajar con GoHighLevel en Israel.
+
+GoHighLevel y HighLevel son marcas comerciales de HighLevel Inc. Esta página no es un sitio oficial de la empresa.
+
+=== https://l-be.com/es/gohighlevel-ai ===
+GoHighLevel en Israel (https://l-be.com/es/gohighlevel)
+
+# Sistema GoHighLevel con diez agentes de IA
+
+Todas las conversaciones, los leads y los clientes del negocio en un solo sistema, y agentes de IA que trabajan dentro de él: responden, hacen seguimiento, recuerdan e informan. Un producto listo, con un contenido fijo y soporte en hebreo.
+
+Primera consulta gratis (https://l-be.com/es/#contact) Reservar una llamada (https://calendly.com/subk/intro-call)
+Para qué sirve
+
+# Un negocio que no pierde leads, clientes ni información
+
+- Cada lead se atiende hasta el final Las consultas de todos los canales entran en un solo lugar, y hay quien comprueba que ninguna quede olvidada.
+
+- Cada cliente recibe lo que le corresponde El servicio no depende de la memoria de quien está de turno. El sistema hace seguimiento y avisa.
+
+- La gerencia ve lo que ocurre Los informes, los indicadores y los objetivos les llegan a ustedes, sin tener que perseguir los datos.
+
+Canales
+
+# Todas las conversaciones entran en un solo lugar
+
+No importa desde dónde les hayan escrito. La conversación, el historial y la gestión están en la misma ficha de cliente.
+
+- WhatsApp
+
+- Facebook
+
+- Instagram
+
+- Chat en el sitio web
+
+- Agente de voz por teléfono
+
+- TikTok, a través de una interfaz externa
+
+Ante leads y clientes
+
+# Cuatro agentes que hablan, escriben y mantienen el contacto
+
+-
+# Agente de conversaciones
+Conversa con leads y clientes en todos los canales.
+El mismo agente cumple varios roles, según la etapa del cliente: cualificación de leads, preventa, venta, seguimientos, onboarding de clientes nuevos, acompañamiento, atención al cliente, soporte y posventa.
+
+-
+# Agente de contenido
+Escribe mensajes y correos electrónicos para los clientes.
+Un mensaje de bienvenida para un lead nuevo, un recordatorio antes de una reunión o un correo a clientes que llevan un tiempo sin comprar.
+
+-
+# Agente de opiniones y recomendaciones
+Pide su opinión a cada cliente en el momento adecuado para él, y facilita que quien quiera recomendar deje una recomendación.
+¿Un cliente escribió que no está satisfecho? La persona responsable recibe un aviso, y se puede atender a tiempo.
+
+-
+# Agente de embajadores y afiliados
+Detecta a clientes que estarán encantados de recomendar el negocio de boca en boca, y los acompaña como afiliados que reciben una comisión.
+Un cliente de hace tiempo que ya ha enviado a amigos recibe una propuesta clara para sumarse.
+
+Primera consulta gratis (https://l-be.com/es/#contact) Reservar una llamada (https://calendly.com/subk/intro-call)
+Que nada se pierda por el camino
+
+# Cuatro agentes que sostienen el trabajo diario
+
+-
+# Agente de control de leads
+Comprueba que ningún lead se pierda por el camino, y que cada lead se atienda hasta el final.
+Un lead que no recibió respuesta, o un presupuesto al que nadie dio seguimiento, vuelven a aparecer para que se atiendan.
+
+-
+# Agente de expedientes de clientes
+Se asegura de que cada cliente que paga reciba el servicio que le corresponde.
+Si una etapa de un cliente se retrasa, llega a la persona responsable antes de que el cliente tenga que preguntar.
+
+-
+# Agente de secretaría
+Gestiona los recordatorios y la agenda del día de cada persona del equipo, y busca constantemente qué conviene recordar.
+Antes de una reunión: qué se acordó la vez anterior, y qué sigue abierto.
+
+-
+# Agente de ejecución
+Hace en el sistema lo que se le pide: actualiza, busca y escribe, en lugar de tener que pasar de una pantalla a otra.
+"Pasa este lead a la etapa de presupuesto, y recuérdame que lo contacte mañana".
+
+Dar a la gerencia una visión clara
+
+# Dos agentes que trabajan para quien dirige
+
+-
+# Agente de informes y resúmenes
+Revisa los datos y envía a la gerencia un informe diario, semanal o periódico.
+Cuántos leads entraron, cuántos se cerraron y qué está pendiente de atender.
+
+-
+# Agente de indicadores y objetivos
+Ayuda a definir indicadores y objetivos en cada nivel, y hace seguimiento de su cumplimiento.
+Un objetivo que empieza a retrasarse aparece antes de fin de mes, y no después.
+
+Incluido en el sistema
+
+# Y alrededor de los agentes, un sistema completo de marketing y ventas
+
+- Captación de leads desde todas las fuentes de información del negocio
+
+- Envío de las conversiones de vuelta a Meta y a Google, para que las campañas aprendan quién compró de verdad
+
+- Audiencias para remarketing, a partir de la actividad en el sitio web y fuera de él
+
+- Embudos de venta (Pipelines) para gestionar los procesos de marketing y ventas
+
+- Automatizaciones según la etapa de marketing y ventas
+
+- Agendas y reserva de reuniones y llamadas, sin una herramienta aparte
+
+- Panel de gestión, marketing y ventas
+
+- Reunión de consultoría de marketing, gratis
+
+- Soporte desde Israel, en hebreo
+
+Cómo funciona
+
+# Un producto estándar, sin sorpresas por el camino
+
+Un proyecto abierto tiende a alargarse. Por eso el sistema llega con un contenido definido de antemano, y todos saben qué reciben.
+
+- Contenido fijo El sistema es un producto listo. Lo que aparece en esta página está definido de antemano, y por eso la puesta en marcha es breve y clara.
+
+- Adaptaciones incluidas Se piden al bot de solicitudes, con sus propias palabras. El bot reúne las solicitudes y las pasa a mi equipo para que las realice.
+
+- Cambios fuera del contenido incluido Son posibles, con un coste adicional. Primero reciben un precio, y después deciden.
+
+Cómo empezar
+
+# Cuatro pasos hasta que el sistema funciona
+
+- Llamada de presentación Se entiende cómo trabaja hoy el negocio, y si el sistema es adecuado para él.
+
+- Conexión de los canales WhatsApp, redes sociales, sitio web, teléfono y fuentes de leads.
+
+- Configuración de los agentes Qué saben del negocio, cómo hablan y cuándo pasan la conversación a una persona.
+
+- Formación y puesta en marcha El equipo empieza a trabajar, y yo sigo acompañando.
+
+Preguntas frecuentes
+
+# Preguntas y respuestas sobre el sistema
+
+# ¿Qué diferencia hay entre este sistema y GoHighLevel normal?
+
+GoHighLevel es una plataforma vacía: los procesos, las automatizaciones y los agentes hay que construirlos en ella. Aquí se recibe ya construida, con un contenido fijo y con soporte en hebreo.
+
+# ¿El agente de IA responde solo a los clientes?
+
+Sí, dentro de los límites que se definen en conjunto durante la puesta en marcha: qué responde solo, y cuándo pasa la conversación a una persona. Se recomienda empezar con límites estrechos y ampliarlos poco a poco.
+
+# ¿El agente de voz habla hebreo?
+
+Sí. La voz y el guion se adaptan al negocio, y escuchamos al agente juntos antes de que responda a los clientes.
+
+# ¿Se puede probar el agente de voz antes de empezar?
+
+No hay una demostración abierta. El agente de voz lo construyo para mis clientes, para cada negocio por separado. En la llamada inicial podemos repasar lo que haría en el suyo.
+
+# ¿Cómo funciona la conexión con TikTok?
+
+La conexión integrada de HighLevel con los mensajes de TikTok requiere hoy una cuenta de empresa registrada en Estados Unidos  (https://help.gohighlevel.com/support/solutions/articles/155000006703-tiktok-dms-and-comment-automations). Hasta que se abra en Israel, la conexión se hace a través de una interfaz externa, y solo para quien la necesite.
+
+# ¿Hay que cambiar el número de WhatsApp?
+
+No necesariamente. Las opciones se explican en la guía de WhatsApp (https://l-be.com/es/gohighlevel-whatsapp).
+
+# ¿Se puede empezar solo con algunos de los agentes?
+
+Sí, y además es lo recomendable. Normalmente se empieza con el agente de conversaciones y el control de leads, y los demás se activan cuando el equipo ya trabaja con el sistema.
+
+# ¿Cuánto cuesta?
+
+Hay un pago de puesta en marcha y un pago mensual, y además costes de uso como mensajes, llamadas e IA. Después de la llamada de presentación se recibe una propuesta detallada. Cómo se componen los costes: Cuánto cuesta GoHighLevel (https://l-be.com/es/gohighlevel-pricing).
+
+GoHighLevel
+
+# ¿Quieren ver si es adecuado para el negocio?
+
+Unas palabras sobre el negocio y sobre lo que hoy se pierde por el camino, y les responderé. También pueden reservar una llamada directamente en mi agenda.
+
+Reservar una llamada (https://calendly.com/subk/intro-call) Mi portafolio (https://l-be.com/en/portfolio) LinkedIn  (https://www.linkedin.com/in/liron-bialkovich-2508a286)
+
+Más sobre GHL
+
+# Seguir leyendo sobre GoHighLevel
+
+- GoHighLevel en Israel (https://l-be.com/es/gohighlevel) Qué es el sistema, para quién es adecuado y qué hay que adaptar para Israel.
+
+- Traspaso de un sistema existente (https://l-be.com/es/gohighlevel-transfer) Qué se traspasa, qué se vuelve a configurar y cómo hacerlo de forma ordenada.
+
+- Montar una agencia GHL (https://l-be.com/es/gohighlevel-agency) Planes, puesta en marcha y soporte para quienes quieren su propia agencia.
+
+- Cuánto cuesta GoHighLevel (https://l-be.com/es/gohighlevel-pricing) Los planes, los complementos y los costes de uso.
+
+- WhatsApp, teléfono y hebreo (https://l-be.com/es/gohighlevel-whatsapp) La guía para trabajar con GoHighLevel en Israel.
+
+GoHighLevel y HighLevel son marcas comerciales de HighLevel Inc. Esta página no es un sitio oficial de la empresa.
+
+=== https://l-be.com/es/gohighlevel-transfer ===
+GoHighLevel en Israel (https://l-be.com/es/gohighlevel)
+
+# Traspaso de un sistema GoHighLevel a una agencia israelí
+
+¿Ya tienen un sistema, pero es caro, está descuidado o no hay quien responda? Se puede traspasar a mi agencia, con los clientes y el historial, y recibir servicio, mantenimiento y mejoras en hebreo.
+
+Primera consulta gratis (https://l-be.com/es/#contact) Reservar una llamada (https://calendly.com/subk/intro-call)
+[Imagen: Ilustración: un bloque verde y un bloque azul se encajan entre sí y forman un solo cubo]
+
+Qué se recibe
+
+# El mismo sistema, con alguien que se ocupa de él
+
+- Coste mensual
+
+# Un sistema bajo mi agencia, en lugar de una suscripción de agencia completa para un solo negocio
+Se revisa la cuenta actual, y reciben de antemano el importe que pagarán después del traspaso. Así pueden comparar antes de decidir.
+
+- Servicio
+
+# Un solo contacto, en hebreo
+Quien conoce su sistema es también quien les responde. Sin formularios de soporte en inglés y sin diferencias horarias.
+
+- Mejora
+
+# Los procesos que faltan, y orden en lo que ya existe
+Se construyen las automatizaciones que faltan, se arregla lo que se ha roto, se conectan sistemas externos y se añaden agentes de IA.
+
+- Mantenimiento
+
+# Un sistema que alguien cuida
+Las conexiones se caen, los formularios cambian y el personal rota. El sistema recibe mantenimiento continuo, y lo que se construye en él queda documentado.
+
+Primera consulta gratis (https://l-be.com/es/#contact) Reservar una llamada (https://calendly.com/subk/intro-call)
+Antes del traspaso
+
+# Qué se traspasa, y qué se vuelve a configurar
+
+El traspaso es una función integrada en GoHighLevel, pero no todo pasa solo. La preparación es lo que distingue un cambio tranquilo de un día sin WhatsApp.
+
+- Se traspasa con el sistema Los contactos, las conversaciones y el historial de la cuenta. Se traspasa la subcuenta completa, no una parte de ella.
+
+- Números de teléfono Se traspasan si las dos agencias trabajan con la telefonía de HighLevel (LC Phone). Si una de ellas trabaja con Twilio, el traspaso se coordina por separado.
+
+- Correo electrónico Las conexiones de Mailgun o SMTP se eliminan, y también el dominio de envío que asignó la agencia anterior. Se vuelven a configurar. Un dominio de envío que es propiedad de la subcuenta se traspasa con ella.
+
+- WhatsApp y conexiones Se hace de antemano un mapa de cada conexión: WhatsApp, Facebook, Instagram, procesamiento de pagos y agendas. Se comprueban después del traspaso, y se vuelve a conectar lo que haga falta.
+
+Según la guía oficial de HighLevel para traspasar una subcuenta  (https://help.gohighlevel.com/support/solutions/articles/155000002031-sub-account-transfers-transfer-sub-account-to-an-existing-agency), a 29 de diciembre de 2026.
+
+Cómo se hace
+
+# Seis pasos, en este orden
+
+- Revisión del sistema Se repasa lo que hay: procesos, conexiones, números, usuarios y costes.
+
+- Panorama y propuesta Reciben una lista de lo que se traspasa, lo que se vuelve a configurar y lo que conviene mejorar, con un precio.
+
+- Copia de seguridad y preparación Se guardan listas y documentación, y se elige un momento relativamente tranquilo para el negocio.
+
+- Solicitud de traspaso La agencia que hoy tiene la cuenta envía una solicitud de traspaso, y yo la apruebo.
+
+- Comprobaciones después del traspaso Se comprueba que cada canal recibe y envía, y que las automatizaciones se ejecutan.
+
+- Acompañamiento y mejora Se empieza a corregir, mejorar y añadir lo que acordamos.
+
+Esto también es posible
+
+# Servicio sin traspaso
+
+No hace falta cambiar de agencia para recibir ayuda. Pueden dejar el sistema donde está, y trabajar conmigo en construcción, correcciones y mantenimiento.
+
+Y a veces esa es también mi recomendación.
+
+Primera consulta gratis (https://l-be.com/es/#contact) Reservar una llamada (https://calendly.com/subk/intro-call)
+Preguntas frecuentes
+
+# Preguntas y respuestas sobre el traspaso de un sistema
+
+# ¿Quién tiene que aprobar el traspaso?
+
+Los propietarios de la agencia en la que está hoy el sistema envían la solicitud, y la agencia que lo recibe la aprueba. Así se establece en la guía oficial de HighLevel  (https://help.gohighlevel.com/support/solutions/articles/155000002031-sub-account-transfers-transfer-sub-account-to-an-existing-agency).
+
+# ¿Qué se hace si la agencia actual no colabora?
+
+Sin una solicitud de la agencia actual no se puede traspasar la cuenta. En ese caso se revisa qué dice el contrato con ella, se exportan los datos a los que tienen acceso y se monta un sistema nuevo.
+
+# La cuenta está a mi nombre, directamente con HighLevel. ¿Esto es adecuado para mí?
+
+Pueden recibir de mí servicio y mantenimiento sin cambiar nada en la suscripción. Si están pensando en pasar a una cuenta bajo una agencia, primero se revisa qué ocurre con la suscripción existente, y qué conviene de verdad.
+
+# ¿El sistema dejará de funcionar durante el traspaso?
+
+HighLevel no se compromete a un plazo exacto, y por eso el traspaso se planifica para una hora tranquila y cada canal se comprueba justo después.
+
+# ¿De quién son los datos después del traspaso?
+
+Los clientes, las conversaciones y los documentos del negocio son del negocio. Si en el futuro quieren irse a otro lugar, la cuenta se puede traspasar de la misma manera.
+
+# ¿Se puede recibir servicio sin traspasar el sistema?
+
+Sí. Pueden añadirme como usuario y trabajo en el sistema allí donde está. También se puede empezar con una sola sesión de unas horas, tras la cual llega un informe final con recomendaciones.
+
+GoHighLevel
+
+# ¿Repasamos juntos su sistema?
+
+Unas palabras sobre el sistema: con quién está, qué funciona y qué no. Les responderé con los próximos pasos.
+
+Reservar una llamada (https://calendly.com/subk/intro-call) Mi portafolio (https://l-be.com/en/portfolio) LinkedIn  (https://www.linkedin.com/in/liron-bialkovich-2508a286)
+
+Más sobre GHL
+
+# Seguir leyendo sobre GoHighLevel
+
+- GoHighLevel en Israel (https://l-be.com/es/gohighlevel) Qué es el sistema, para quién es adecuado y qué hay que adaptar para Israel.
+
+- Un sistema con diez agentes de IA (https://l-be.com/es/gohighlevel-ai) Un producto listo para negocios que quieren empezar a trabajar.
+
+- Montar una agencia GHL (https://l-be.com/es/gohighlevel-agency) Planes, puesta en marcha y soporte para quienes quieren su propia agencia.
+
+- Cuánto cuesta GoHighLevel (https://l-be.com/es/gohighlevel-pricing) Los planes, los complementos y los costes de uso.
+
+- WhatsApp, teléfono y hebreo (https://l-be.com/es/gohighlevel-whatsapp) La guía para trabajar con GoHighLevel en Israel.
+
+GoHighLevel y HighLevel son marcas comerciales de HighLevel Inc. Esta página no es un sitio oficial de la empresa.
+
+=== https://l-be.com/es/gohighlevel-agency ===
+GoHighLevel en Israel (https://l-be.com/es/gohighlevel)
+
+# Crear una agencia GoHighLevel en Israel
+
+Aviso de transparencia:  soy afiliado independiente de HighLevel. Si se registran a través de un enlace mío, recibo una comisión de HighLevel.
+
+Monto la agencia con ustedes, la adapto a Israel y me quedo para dar soporte: desde la cuenta y la primera plantilla, hasta el cliente que ya trabaja en el sistema.
+
+Primera consulta gratis (https://l-be.com/es/#contact) Reservar una llamada (https://calendly.com/subk/intro-call)
+[Imagen: Ilustración: un plano sobre una hoja, y de él se alza una estructura hecha de bloques]
+
+Para quién es
+
+# Para quienes ya dan servicio a negocios, y quieren ofrecerles también un sistema
+
+- Agencias de marketing Que ya traen leads a sus clientes, y quieren ofrecer también el sistema que los atiende.
+
+- Consultores e implementadores Que conocen los procesos de negocio, y quieren entregar al cliente un sistema y no solo recomendaciones.
+
+- Profesionales de la automatización y la IA Que hoy construyen soluciones puntuales, y quieren una sola base que se pueda duplicar de un cliente a otro.
+
+Los planes
+
+# Qué plan de HighLevel hace falta
+
+Se empieza con el plan más pequeño que les baste, y se sube de plan cuando hay un motivo.
+
+Planes de HighLevel para agencias
+PlanAl mesSubcuentasPara quién
+
+Starter97 dólaresHasta 3 subcuentasAprender el sistema y empezar con los primeros clientes
+
+Unlimited297 dólaresSin límite, con la marca de la agencia en la versión de navegadorUna agencia que da servicio a varios clientes
+
+Founder (antes Pro)497 dólaresSin límite, y con SaaS ModeQuien quiera vender el sistema como suscripción, con cobro y apertura de cuenta automáticos
+
+Según la lista de precios del sitio de HighLevel  (https://www.gohighlevel.com/pricing), a 29 de diciembre de 2026. Los costes de uso no están incluidos.
+
+Qué se monta
+
+# Seis cosas que una agencia necesita, además de una suscripción
+
+La suscripción se abre en unos minutos. Lo que la convierte en una agencia lo construimos juntos.
+
+-
+# Cuenta de agencia
+Elección del plan adecuado, apertura de la cuenta, dominio, marca y permisos.
+
+-
+# Una primera plantilla para duplicar
+Un Snapshot con embudo de ventas, automatizaciones, formularios y mensajes en hebreo, para que el segundo cliente no empiece desde cero.
+
+-
+# Adaptación a Israel
+WhatsApp, números, zona horaria, moneda, alineación a la derecha y conexión con el procesamiento de pagos y las facturas.
+
+-
+# Oferta y precios
+Qué se vende, a quién, qué está incluido y qué se paga aparte. También los costes de uso, que se suelen olvidar.
+
+-
+# Onboarding de clientes
+Un proceso fijo para incorporar a un cliente: cuestionario, conexiones, formación y puesta en marcha.
+
+-
+# Soporte detrás de ustedes
+Cuando un cliente pregunta algo que todavía no se han encontrado, hay con quién consultarlo, en hebreo.
+
+Primera consulta gratis (https://l-be.com/es/#contact) Reservar una llamada (https://calendly.com/subk/intro-call)
+Cómo se trabaja
+
+# De la decisión al primer cliente en el sistema
+
+- Conversación sobre el rumbo A quién venderán, qué tienen ya, y si una agencia es el paso correcto.
+
+- Puesta en marcha Cuenta, marca, primera plantilla y adaptaciones para Israel.
+
+- Primer cliente, juntos Se monta paso a paso, para que el siguiente ya sea cosa de ustedes.
+
+- Soporte continuo Preguntas, incidencias e ideas, con alguien que conoce su agencia.
+
+Con sinceridad
+
+# Para quién no es
+
+- Para quien busca ingresos sin trabajo. Una agencia es un negocio de servicio, y los clientes esperan respuesta.
+
+- Para quien todavía no sabe a quién quiere vender. Primero se elige un público, y después se construye un sistema.
+
+- Para quien necesita una respuesta garantizada a la pregunta de cuánto ganará. No tengo esa promesa, y conviene tener cuidado con quien la dé.
+
+Preguntas frecuentes
+
+# Preguntas y respuestas sobre la creación de una agencia
+
+# ¿Qué plan hace falta para empezar?
+
+Para quien empieza con uno o dos clientes, el plan Starter es suficiente: incluye hasta 3 subcuentas. Más adelante se puede subir de plan. El detalle completo: Cuánto cuesta GoHighLevel (https://l-be.com/es/gohighlevel-pricing).
+
+# ¿Qué es SaaS Mode?
+
+Un modo en el que se vende el sistema como suscripción bajo su propia marca: el cliente se registra, la cuenta se abre automáticamente y el cobro se hace cada mes. Está incluido en el plan de 497 dólares.
+
+# ¿Se puede cobrar a clientes israelíes con SaaS Mode?
+
+Es un punto que se comprueba antes de pagar el plan. El cobro integrado se construyó en torno a Stripe, y HighLevel abrió la opción de conectar también otros proveedores de pago, pero no todos son compatibles. Hasta entonces, se puede cobrar con el procesamiento de pagos que ya tengan.
+
+# ¿Hay que saber programar?
+
+No. Hacen falta orden, paciencia y comprensión de los procesos de venta y de servicio. El conocimiento técnico ayuda en las conexiones con sistemas externos, y ahí pueden contar conmigo.
+
+# ¿Sabrán los clientes que es GoHighLevel?
+
+En los planes que incluyen marca propia, los clientes entran al sistema con el dominio y el logotipo de la agencia.
+
+# ¿Qué ganas tú con esto?
+
+Dos cosas, y están a la vista. Por el acompañamiento cobro, y HighLevel me paga una comisión cuando alguien se registra a través de mi enlace. También se puede recibir mi acompañamiento con una cuenta que ya existe, y esta se queda como está.
+
+GoHighLevel
+
+# ¿Están pensando en una agencia propia?
+
+Unas palabras sobre ustedes y sobre los clientes a los que quieren llegar, y les responderé. También pueden reservar una llamada directamente en mi agenda.
+
+Reservar una llamada (https://calendly.com/subk/intro-call) Mi portafolio (https://l-be.com/en/portfolio) LinkedIn  (https://www.linkedin.com/in/liron-bialkovich-2508a286)
+
+Más sobre GHL
+
+# Seguir leyendo sobre GoHighLevel
+
+- GoHighLevel en Israel (https://l-be.com/es/gohighlevel) Qué es el sistema, para quién es adecuado y qué hay que adaptar para Israel.
+
+- Un sistema con diez agentes de IA (https://l-be.com/es/gohighlevel-ai) Un producto listo para negocios que quieren empezar a trabajar.
+
+- Traspaso de un sistema existente (https://l-be.com/es/gohighlevel-transfer) Qué se traspasa, qué se vuelve a configurar y cómo hacerlo de forma ordenada.
+
+- Cuánto cuesta GoHighLevel (https://l-be.com/es/gohighlevel-pricing) Los planes, los complementos y los costes de uso.
+
+- WhatsApp, teléfono y hebreo (https://l-be.com/es/gohighlevel-whatsapp) La guía para trabajar con GoHighLevel en Israel.
+
+GoHighLevel y HighLevel son marcas comerciales de HighLevel Inc. Esta página no es un sitio oficial de la empresa.
+
+=== https://l-be.com/es/gohighlevel-pricing ===
+GoHighLevel en Israel (https://l-be.com/es/gohighlevel)
+
+# ¿Cuánto cuesta GoHighLevel?
+
+Aviso de transparencia:  soy afiliado independiente de HighLevel. Si se registran a través de un enlace mío, recibo una comisión de HighLevel.
+
+La suscripción cuesta 97, 297 o 497 dólares al mes. A eso se suman los costes de uso y los complementos, y normalmente también una puesta en marcha. Aquí están todas las partes, en un solo lugar y en español.
+
+Primera consulta gratis (https://l-be.com/es/#contact) Reservar una llamada (https://calendly.com/subk/intro-call)
+[Imagen: Ilustración: una bandeja con compartimentos y, en cada uno, un módulo distinto de cubos. Otros tres módulos están a punto de entrar en los compartimentos libres]
+
+La suscripción
+
+# Los tres planes
+
+Planes de suscripción de HighLevel
+PlanAl mesQué incluyePara quién
+
+Starter97 dólaresHasta 3 subcuentas, y todas las funciones principalesUn solo negocio, o una agencia que empieza
+
+Unlimited297 dólaresSubcuentas sin límite, marca propia del sistema en el navegador, y cobro del uso a los clientes a precio de costeUna agencia con varios clientes
+
+Founder (antes Pro)497 dólaresTodo lo de Unlimited, y además SaaS Mode para vender el sistema como suscripciónUna agencia que vende el sistema como producto
+
+Según la lista de precios del sitio de HighLevel  (https://www.gohighlevel.com/pricing), a 29 de diciembre de 2026. También hay un plan Enterprise, con precio según presupuesto.
+
+Complementos
+
+# Qué cuesta dinero además de la suscripción
+
+Los complementos por los que más preguntan los negocios y las agencias en Israel. Solo se paga por lo que se activa.
+
+Complementos habituales
+ComplementoAl mesNotas
+
+WhatsApp10 dólaresPor cada subcuenta. Los mensajes de plantilla tienen además un pago a Meta
+
+AI Employee, plan Growth50 dólaresPor cada subcuenta, con un cupo de uso
+
+AI Employee, plan Unlimited97 dólaresPor cada subcuenta
+
+Aplicación con marca propia para clientes (Client Portal)49 dólaresPor cada subcuenta
+
+Aplicación móvil con marca totalmente propia497 dólaresPor agencia
+
+Dirección IP dedicada para correo electrónico59 dólaresPor cada dirección
+
+La lista es parcial. Todos los complementos aparecen en el sitio de HighLevel  (https://www.gohighlevel.com/pricing).
+
+El panorama completo
+
+# Cuatro partes de un coste real
+
+- La suscripción Un importe fijo cada mes. Los contactos y los usuarios son ilimitados en todos los planes.
+
+- El uso Los mensajes, las llamadas, los correos electrónicos y la IA se cobran según el consumo, además de la suscripción. Es la parte que conviene estimar de antemano.
+
+- La puesta en marcha Especificación, construcción, conexiones y formación. Un pago único, según el alcance.
+
+- El acompañamiento Mantenimiento, cambios y soporte. Un pago mensual, según lo que necesite el negocio.
+
+Dos caminos
+
+# Una cuenta independiente, o una cuenta bajo una agencia
+
+-
+# Cuenta independiente con HighLevel
+Se paga la suscripción completa y el uso directamente a HighLevel. Es adecuado para quien tiene a alguien que construya y mantenga el sistema. El soporte es en inglés.
+
+-
+# Cuenta bajo una agencia
+La agencia tiene la suscripción, y el negocio paga por su sistema. El precio lo fija la agencia, y por eso hay que preguntar qué incluye: uso, soporte, mantenimiento y cambios.
+
+Antes de firmar
+
+# Cuatro preguntas para cualquier agencia, también para mí
+
+- ¿Los costes de uso están incluidos? Y si no, ¿cómo se cobran?
+
+- ¿Qué pasa con los datos y con el sistema si se deja de trabajar juntos?
+
+- ¿Cuántos cambios al mes están incluidos, y cuánto cuesta un cambio adicional?
+
+- ¿Quién responde cuando algo no funciona, en qué idioma y en qué horario?
+
+Primera consulta gratis (https://l-be.com/es/#contact) Reservar una llamada (https://calendly.com/subk/intro-call)
+Preguntas frecuentes
+
+# Preguntas y respuestas sobre el precio
+
+# ¿Cuánto cuesta GoHighLevel en séqueles?
+
+La lista de precios de HighLevel está en dólares, y por eso el importe en séqueles varía según el tipo de cambio del dólar en el día del cobro. Un negocio israelí también debe tener en cuenta la comisión de conversión de la tarjeta de crédito.
+
+# ¿Cuánto cuesta WhatsApp en GoHighLevel?
+
+10 dólares al mes por cada subcuenta, y además un pago a Meta por los mensajes de plantilla. Las respuestas dentro de las 24 horas desde el último mensaje del cliente no tienen coste por mensaje. La explicación completa: GoHighLevel y WhatsApp en Israel (https://l-be.com/es/gohighlevel-whatsapp).
+
+# ¿Hay permanencia?
+
+No. Según HighLevel, la suscripción es mensual, y se puede subir de plan, bajar de plan o cancelar.
+
+# ¿Se puede abaratar un sistema GHL existente?
+
+A veces. Si se paga por un plan que no se aprovecha, o por complementos que nadie usa, hay margen de ahorro. Así se comprueba: Traspaso de un sistema GoHighLevel (https://l-be.com/es/gohighlevel-transfer).
+
+# ¿Cuánto cuesta una implementación contigo?
+
+El precio depende del alcance, y por eso no se publica en el sitio. La primera consulta es gratis, y después se recibe una propuesta detallada.
+
+GoHighLevel
+
+# ¿Quieren una cifra adecuada para su negocio?
+
+Unas palabras sobre el negocio: cuántas personas, cuántos leads al mes y en qué canales. Les responderé con una estimación detallada.
+
+Reservar una llamada (https://calendly.com/subk/intro-call) Mi portafolio (https://l-be.com/en/portfolio) LinkedIn  (https://www.linkedin.com/in/liron-bialkovich-2508a286)
+
+Más sobre GHL
+
+# Seguir leyendo sobre GoHighLevel
+
+- GoHighLevel en Israel (https://l-be.com/es/gohighlevel) Qué es el sistema, para quién es adecuado y qué hay que adaptar para Israel.
+
+- Un sistema con diez agentes de IA (https://l-be.com/es/gohighlevel-ai) Un producto listo para negocios que quieren empezar a trabajar.
+
+- Traspaso de un sistema existente (https://l-be.com/es/gohighlevel-transfer) Qué se traspasa, qué se vuelve a configurar y cómo hacerlo de forma ordenada.
+
+- Montar una agencia GHL (https://l-be.com/es/gohighlevel-agency) Planes, puesta en marcha y soporte para quienes quieren su propia agencia.
+
+- WhatsApp, teléfono y hebreo (https://l-be.com/es/gohighlevel-whatsapp) La guía para trabajar con GoHighLevel en Israel.
+
+GoHighLevel y HighLevel son marcas comerciales de HighLevel Inc. Esta página no es un sitio oficial de la empresa.
+
+=== https://l-be.com/es/gohighlevel-whatsapp ===
+GoHighLevel en Israel (https://l-be.com/es/gohighlevel)
+
+# GoHighLevel y WhatsApp en Israel
+
+La guía para trabajar con el sistema en Israel: cómo se conecta WhatsApp, cuánto cuesta, y qué se hace con el hebreo, el teléfono, el procesamiento de pagos y las facturas.
+
+Primera consulta gratis (https://l-be.com/es/#contact) Reservar una llamada (https://calendly.com/subk/intro-call)
+[Imagen: Ilustración: un cubo central oscuro y ocho cubos de colores a su alrededor. Cada uno está unido a él con una línea continua]
+
+Antes de empezar
+
+# Cuatro cosas que hacen falta para conectar WhatsApp
+
+- Una cuenta comercial de Meta La conexión se hace desde la configuración de GoHighLevel, iniciando sesión en la cuenta de Facebook del negocio.
+
+- Un número destinado al negocio Un número móvil o fijo en el que se pueda recibir un código de verificación. Un número por cada subcuenta.
+
+- Verificación del negocio Meta pide documentos del negocio. Sin verificación se pueden abrir hasta 250 conversaciones iniciadas por el negocio en 24 horas.
+
+- Plantillas aprobadas Un mensaje que inicia el negocio se envía con una plantilla que Meta ha aprobado de antemano. Se preparan varias plantillas antes de la puesta en marcha.
+
+Qué número
+
+# Tres maneras de conectar un número
+
+-
+# Seguir con la aplicación en el teléfono
+HighLevel admite una conexión (Coexistence) que deja WhatsApp Business en el teléfono y, al mismo tiempo, conecta el número al sistema. Antes de empezar se comprueba que su número cumple los requisitos.
+
+-
+# Pasar el número al sistema
+El número funciona solo a través de GoHighLevel. Antes de la conexión se elimina su cuenta en la aplicación, y por eso primero se hace una copia de seguridad de las conversaciones.
+
+-
+# Abrir un número nuevo
+La manera más sencilla. El número existente se queda como está, y se publica el nuevo.
+
+Las reglas
+
+# Cuándo se puede escribir, y cuándo se paga
+
+La conexión cuesta 10 dólares al mes por cada subcuenta. Aparte de eso, el pago depende de quién escribió primero.
+
+- Un cliente les escribió Se abre una ventana de 24 horas, que se renueva con cada mensaje suyo. Dentro de la ventana se puede responder libremente, y sin coste por mensaje.
+
+- Pasaron 24 horas Solo se puede escribir con una plantilla aprobada. Por la plantilla se paga a Meta, según el país y el tipo de mensaje.
+
+- Mensajes publicitarios La ley de comunicaciones de Israel exige un consentimiento expreso y previo para recibir publicidad, y una forma sencilla de darse de baja. En el sistema se guarda cuándo y cómo se dio el consentimiento.
+
+Más allá de WhatsApp
+
+# Hebreo, teléfono, procesamiento de pagos y facturas
+
+-
+# Interfaz en hebreo
+A día de hoy no he encontrado el hebreo en la lista oficial de idiomas de la interfaz de administración, y por eso el equipo trabaja en inglés. Los nombres de los campos, las etapas, las etiquetas y las plantillas se escriben en hebreo, y eso es la mayor parte de lo que se ve en el día a día.
+
+-
+# Formularios, páginas y correos electrónicos
+No hay una alineación completa a la derecha con un solo clic. Se configura una vez en una plantilla, y se duplica a partir de ella.
+
+-
+# Teléfono y SMS
+Se comprueba de antemano qué número israelí se puede conectar y quién es el proveedor. A veces lo correcto es conservar la centralita existente y conectarla al sistema.
+
+-
+# Procesamiento de pagos y facturas
+La factura fiscal se emite en un sistema israelí. Se conecta de modo que un pago o un cambio de etapa en la operación emita un documento y quede registrado en la ficha del cliente.
+
+-
+# TikTok
+La conexión integrada con los mensajes requiere una cuenta de empresa registrada en Estados Unidos  (https://help.gohighlevel.com/support/solutions/articles/155000006703-tiktok-dms-and-comment-automations). En Israel se trabaja por ahora con una interfaz externa.
+
+-
+# Zona horaria, moneda y días laborables
+De domingo a jueves, hora de Israel y séqueles. Parece un detalle, hasta que el primer recordatorio sale en plena noche.
+
+La información se ha contrastado con el centro de ayuda de HighLevel  (https://help.gohighlevel.com/support/solutions/articles/155000002698), a 29 de diciembre de 2026. Las reglas de Meta y de HighLevel cambian, y la parte sobre la ley es información general y no asesoramiento jurídico.
+
+Primera consulta gratis (https://l-be.com/es/#contact) Reservar una llamada (https://calendly.com/subk/intro-call)
+Preguntas frecuentes
+
+# Preguntas y respuestas sobre WhatsApp y el hebreo
+
+# ¿Se puede conectar el WhatsApp actual del negocio a GoHighLevel?
+
+En la mayoría de los casos, sí. Hay tres maneras: seguir trabajando también desde el teléfono, pasar el número al sistema o abrir un número nuevo. La elección depende del número y de la forma de trabajar del equipo.
+
+# ¿Se conserva el historial de las conversaciones?
+
+En la conexión que deja la aplicación en el teléfono, HighLevel permite sincronizar hasta seis meses de conversaciones. Cuando se pasa el número por completo, se hace antes una copia de seguridad de las conversaciones.
+
+# ¿Se puede enviar un mensaje a toda la lista de clientes?
+
+Se puede, con una plantilla aprobada y solo a quien haya aceptado recibirlo. Enviar a quien no lo ha pedido perjudica la calificación del número, y expone al negocio a demandas.
+
+# ¿Un agente de IA puede responder en WhatsApp?
+
+Sí. El agente responde desde la misma bandeja de conversaciones, y pasa la conversación a una persona cuando hace falta. Así se ve en el sistema con los agentes de IA (https://l-be.com/es/gohighlevel-ai).
+
+# ¿Existe una interfaz de GoHighLevel en hebreo?
+
+No he encontrado soporte oficial para una interfaz de administración en hebreo. Hay complementos de otras empresas que traducen el menú. Lo que ven los clientes se construye en hebreo en cualquier caso.
+
+GoHighLevel
+
+# ¿Conectamos el WhatsApp del negocio?
+
+Unas palabras sobre el número, sobre quién responde y sobre los sistemas que ya tienen, y les responderé.
+
+Reservar una llamada (https://calendly.com/subk/intro-call) Mi portafolio (https://l-be.com/en/portfolio) LinkedIn  (https://www.linkedin.com/in/liron-bialkovich-2508a286)
+
+Más sobre GHL
+
+# Seguir leyendo sobre GoHighLevel
+
+- GoHighLevel en Israel (https://l-be.com/es/gohighlevel) Qué es el sistema, para quién es adecuado y qué hay que adaptar para Israel.
+
+- Un sistema con diez agentes de IA (https://l-be.com/es/gohighlevel-ai) Un producto listo para negocios que quieren empezar a trabajar.
+
+- Traspaso de un sistema existente (https://l-be.com/es/gohighlevel-transfer) Qué se traspasa, qué se vuelve a configurar y cómo hacerlo de forma ordenada.
+
+- Montar una agencia GHL (https://l-be.com/es/gohighlevel-agency) Planes, puesta en marcha y soporte para quienes quieren su propia agencia.
+
+- Cuánto cuesta GoHighLevel (https://l-be.com/es/gohighlevel-pricing) Los planes, los complementos y los costes de uso.
 
 GoHighLevel y HighLevel son marcas comerciales de HighLevel Inc. Esta página no es un sitio oficial de la empresa.

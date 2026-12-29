@@ -20,7 +20,12 @@
 - [Digital dreams: system specification for founders](https://l-be.com/digital-dreams): why planning costs less than building, and five working rules for specifying complex systems
 - [L-Be, the business operating system](https://l-be.com/business-ai): one place where people and AI agents work together, with tasks, seats and ownership, approval gates, dashboards, BI and AI traffic management; AI proposes, a person decides
 - [Kala CRM: an Israeli CRM system](https://l-be.com/kala-crm): Liron has accompanied its development since day one and implements it for Israeli companies
-- [GoHighLevel (GHL) in Israel](https://l-be.com/gohighlevel): GHL setup for companies, help for founders already on GHL, and setting up a GHL agency, in Hebrew
+- [GoHighLevel (GHL) in Israel](https://l-be.com/gohighlevel): GHL setup for companies, help for businesses already on GHL, and setting up a GHL agency, in Hebrew
+- [GoHighLevel system with ten AI agents](https://l-be.com/gohighlevel-ai): a ready-made system with a fixed scope: channels, AI agents, pipelines, automations, reports
+- [Moving a GoHighLevel account to an Israeli agency](https://l-be.com/gohighlevel-transfer): what moves, what is set up again, who approves; also support without moving
+- [Opening a GoHighLevel agency in Israel](https://l-be.com/gohighlevel-agency): plans, setup, adaptation to Israel and ongoing support (Liron earns a commission from HighLevel)
+- [What GoHighLevel costs](https://l-be.com/gohighlevel-pricing): plans, add-ons, usage and questions to ask an agency
+- [GoHighLevel with WhatsApp and Hebrew in Israel](https://l-be.com/gohighlevel-whatsapp): connecting a number, templates, the 24-hour window, Hebrew, phone and invoices
 - [Privacy policy](https://l-be.com/privacy): no cookies, no tracking; personal details are sent only through forms
 - [Terms of use](https://l-be.com/terms)
 - [Accessibility statement and glossary](https://l-be.com/accessibility): how the site was made accessible, and plain-language definitions of the abbreviations used

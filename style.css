@@ -779,3 +779,21 @@ html.a11y-big .matrix { -webkit-mask-image: none; mask-image: none; }
 .stats.light .quote blockquote { margin: 0; font-family: var(--font-display); font-weight: 900; font-size: clamp(1.5rem, 2.4vw, 1.875rem); line-height: 1.2; }
 .stats.light .quote > span { font-size: 0.9375rem; color: var(--ink-soft); }
 .stats.light .quote a { color: var(--ink); font-weight: 600; }
+
+/* GoHighLevel pages: price tables, the commission disclosure, four-step row */
+.table-scroll { width: 100%; overflow-x: auto; border: var(--rule); background: var(--surface); }
+.data-table { width: 100%; min-width: 40rem; border-collapse: collapse; text-align: start; }
+.data-table caption { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.data-table th, .data-table td { padding: 1rem 1.25rem; text-align: start; vertical-align: top; }
+.data-table thead th { background: var(--ink); color: var(--on-ink); font-weight: 600; }
+.data-table tbody tr + tr > * { border-top: var(--rule); }
+.data-table tbody th { font-weight: 700; }
+.data-table td:nth-child(2) { font-weight: 600; white-space: nowrap; }
+.disclosure { border-inline-start: 4px solid var(--sky-3); padding-inline-start: 0.875rem; font-size: 1rem; max-width: 34rem; }
+.offer .more { margin-top: 0.25rem; }
+.offer .more a, .changes b a { display: inline-block; min-height: 44px; padding-block: 0.5rem; font-weight: 600; color: var(--sky-ink); text-underline-offset: 0.3em; }
+.changes b a { font-weight: 700; }
+.steps.four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+html.a11y-big .steps.four { grid-template-columns: minmax(0, 1fr); }
+@media (max-width: 56rem) { .steps.four { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 46rem) { .steps.four { grid-template-columns: minmax(0, 1fr); } }

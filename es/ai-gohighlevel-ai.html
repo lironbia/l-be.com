@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sistema GoHighLevel con agentes de IA · AI MODE · L-Be</title>
+<meta name="description" content="Versión AI MODE de la página &quot;Sistema GoHighLevel con agentes de IA&quot; del sitio L-Be: el contenido completo de la página, sin diseño.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://l-be.com/es/gohighlevel-ai">
+<link rel="alternate" type="text/markdown" href="https://l-be.com/llms-full.txt" title="Full site content as Markdown">
+<link rel="icon" type="image/png" href="https://l-be.com/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="L-Be">
+<meta property="og:title" content="Sistema GoHighLevel con agentes de IA · AI MODE · L-Be">
+<meta property="og:description" content="Versión AI MODE de la página &quot;Sistema GoHighLevel con agentes de IA&quot; del sitio L-Be: el contenido completo de la página, sin diseño.">
+<meta property="og:url" content="https://l-be.com/es/gohighlevel-ai">
+<meta property="og:image" content="https://l-be.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://assets.calendly.com; style-src 'self' 'unsafe-inline' https://assets.calendly.com; img-src 'self' data: blob: https://assets.calendly.com; font-src 'self'; connect-src 'self' https://hook.eu1.make.com; frame-src https://calendly.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<style>
+/* Written to read like the Markdown it mirrors: one column, monospace, visible structure markers. */
+body{margin:0;background:#fff;color:#111;font:14px/1.55 ui-monospace,"Cascadia Mono",Consolas,"Courier New",monospace}
+main{max-width:76ch;margin:0 auto;padding:1rem}
+pre{margin:0 0 1rem;font:inherit;direction:ltr;text-align:left;white-space:pre-wrap;color:#555}
+h1,h2,h3,h4{font:inherit;font-weight:700;margin:1.25rem 0 .25rem}
+h1::before{content:"# "}h2::before{content:"## "}h3::before{content:"### "}h4::before{content:"#### "}
+h1::before,h2::before,h3::before,h4::before,li::before,blockquote::before,hr::before{color:#555;font-weight:400}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+a:focus-visible{outline:3px solid #0b3d91;outline-offset:2px}
+/* Way back to the regular site, always in reach */
+.bar{position:sticky;top:0;z-index:2;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;padding:.5rem 1rem;background:#fff;border-bottom:1px solid #111;font-size:14px}
+.bar a,.bar button{display:inline-flex;align-items:center;min-height:44px;padding:0 .75rem;border:1px solid #111;color:#111;background:#fff;text-decoration:none;font:inherit;font-weight:700;cursor:pointer}
+.bar a.dark{background:#111;color:#fff}
+.bar .real-off,.bar .real-note{display:none}
+/* REAL AI MODE (a joke): the whole page shrunk into one small square in the middle of the screen. Pure CSS. */
+#real:target~.bar .real-on{display:none}
+#real:target~.bar .real-off{display:inline-flex}
+#real:target~.bar .real-note{display:inline}
+#real:target~main{position:fixed;left:50%;top:50%;box-sizing:border-box;width:560vmin;height:560vmin;max-width:none;margin:0;padding:12vmin;overflow:auto;line-height:1.05;background:#fff;border:10px solid #111;transform:translate(-50%,-50%) scale(.1)}
+#real:target~main *{margin:0}
+/* Contact form for AI agents: reads like a request body, works like a normal form */
+.agent{margin:1.5rem 0 0;padding:1rem 1.25rem 1.25rem;background:#0e1420;color:#e8edf5}
+.agent h2{margin-top:0}
+.agent h2::before{color:#7ad3a0}
+.agent a{color:#b9daf7}
+.agent pre{color:#a9efc6;overflow-x:auto;white-space:pre}
+.agent .row{display:grid;grid-template-columns:16ch minmax(0,1fr);gap:.25rem .75rem;align-items:start;margin:.75rem 0}
+.agent .key{color:#74b4f2;text-align:left;padding-top:.7rem}
+.agent .hint{margin:.2rem 0 0;color:#cfd6e2;font-size:13px}
+.agent input[type=text],.agent textarea{box-sizing:border-box;width:100%;min-height:44px;padding:.6rem .7rem;font:inherit;color:#fff;background:#141b2b;border:1px solid #74b4f2;border-radius:0}
+.agent .check{display:flex;gap:.6rem;align-items:center;min-height:44px}
+.agent .check input{width:22px;height:22px;accent-color:#a9efc6}
+.agent [aria-invalid]{border-color:#f8a09b;outline:2px solid #f8a09b}
+.agent input:focus-visible,.agent textarea:focus-visible,.agent button:focus-visible{outline:3px solid #a9efc6;outline-offset:2px}
+.agent button{min-height:44px;padding:0 1.25rem;font:inherit;font-weight:700;color:#0e1420;background:#a9efc6;border:0;cursor:pointer}
+.agent-status{min-height:1.5em;margin:.75rem 0 0;direction:rtl;text-align:right;white-space:pre-wrap}
+.agent-status[data-state=error]{color:#f8a09b}
+@media (max-width:40rem){.agent .row{grid-template-columns:minmax(0,1fr)}.agent .key{padding-top:0}}
+.agent form[data-sent] .row,.agent form[data-sent] button[type=submit]{display:none}
+.agent .form-again{display:none;margin-top:.75rem;background:transparent;color:#a9efc6;border:1px solid #a9efc6}
+.agent form[data-sent] .form-again{display:inline-block}
+p{margin:.25rem 0}
+ul,ol{margin:.25rem 0;padding:0;list-style:none}
+ul ul{padding-inline-start:2ch}
+li{padding:.2rem 0}
+li::before{content:"- "}
+blockquote{margin:.5rem 0}blockquote::before{content:"> "}
+hr{border:0;margin:1rem 0;height:auto}hr::before{content:"---"}
+a{color:#0b3d91}
+.copy-prompt{min-height:44px;padding:0 1rem;font:inherit;font-weight:700;color:#fff;background:#111;border:1px solid #111;cursor:pointer}
+table{border-collapse:collapse;margin:.5rem 0}th,td{border:1px solid #555;padding:.2rem .6rem;text-align:start}
+dt{font-weight:700;margin-top:.5rem}dd{margin:0}
+[lang="en"]{direction:ltr;text-align:left}
+</style>
+</head>
+<body>
+<span id="real"></span>
+<nav class="bar" aria-label="Navegación de AI MODE">
+<a class="dark" href="https://l-be.com/es/gohighlevel-ai">← A la página normal</a> <a href="https://l-be.com/es/ai#tree">Árbol del sitio</a> <a href="https://l-be.com/es/ai-all">Todo el sitio en una página</a> <a href="https://l-be.com/es/ai#agent-contact">Contacto</a>
+<button type="button" id="copy-ai">Copiar el contenido</button>
+<span id="copy-ai-status" role="status"></span> <a class="real-on" href="#real" lang="en">REAL AI MODE</a> <a class="real-off" href="#">Volver al tamaño humano</a> <span class="real-note">Así le gusta leer a la IA: apretado, pequeño y sin espacios.</span>
+</nav>
+<main>
+<div id="ai-content">
+<pre>---
+url: https://l-be.com/ai-gohighlevel-ai
+canonical: https://l-be.com/gohighlevel-ai
+site_tree: https://l-be.com/ai#tree
+whole_site: https://l-be.com/ai-all
+language: he
+updated: 2026-10-12
+---</pre>
+<p><a href="https://l-be.com/es/ai-gohighlevel">GoHighLevel en Israel</a></p>
+      <h1>Sistema GoHighLevel con diez agentes de IA</h1>
+      <p>Todas las conversaciones, los leads y los clientes del negocio en un solo sistema, y agentes de IA que trabajan dentro de él: responden, hacen seguimiento, recuerdan e informan. Un producto listo, con un contenido fijo y soporte en hebreo.</p>
+      <a href="https://l-be.com/es/ai#agent-contact">Primera consulta gratis</a> <a href="https://calendly.com/subk/intro-call" target="_blank" rel="noopener">Reservar una llamada<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>
+      <p>Para qué sirve</p>
+      <h2>Un negocio que no pierde leads, clientes ni información</h2>
+    <ul>
+      <li><b>Cada lead se atiende hasta el final</b> Las consultas de todos los canales entran en un solo lugar, y hay quien comprueba que ninguna quede olvidada.</li>
+      <li><b>Cada cliente recibe lo que le corresponde</b> El servicio no depende de la memoria de quien está de turno. El sistema hace seguimiento y avisa.</li>
+      <li><b>La gerencia ve lo que ocurre</b> Los informes, los indicadores y los objetivos les llegan a ustedes, sin tener que perseguir los datos.</li>
+    </ul>
+      <p>Canales</p>
+      <h2>Todas las conversaciones entran en un solo lugar</h2>
+      <p>No importa desde dónde les hayan escrito. La conversación, el historial y la gestión están en la misma ficha de cliente.</p>
+    <ul>
+      <li>WhatsApp</li>
+      <li>Facebook</li>
+      <li>Instagram</li>
+      <li>Chat en el sitio web</li>
+      <li>Agente de voz por teléfono</li>
+      <li>TikTok, a través de una interfaz externa</li>
+    </ul>
+      <p>Ante leads y clientes</p>
+      <h2>Cuatro agentes que hablan, escriben y mantienen el contacto</h2>
+    <ul>
+      <li><h3>Agente de conversaciones</h3><p>Conversa con leads y clientes en todos los canales.</p><p>El mismo agente cumple varios roles, según la etapa del cliente: cualificación de leads, preventa, venta, seguimientos, onboarding de clientes nuevos, acompañamiento, atención al cliente, soporte y posventa.</p></li>
+      <li><h3>Agente de contenido</h3><p>Escribe mensajes y correos electrónicos para los clientes.</p><p>Un mensaje de bienvenida para un lead nuevo, un recordatorio antes de una reunión o un correo a clientes que llevan un tiempo sin comprar.</p></li>
+      <li><h3>Agente de opiniones y recomendaciones</h3><p>Pide su opinión a cada cliente en el momento adecuado para él, y facilita que quien quiera recomendar deje una recomendación.</p><p>¿Un cliente escribió que no está satisfecho? La persona responsable recibe un aviso, y se puede atender a tiempo.</p></li>
+      <li><h3>Agente de embajadores y afiliados</h3><p>Detecta a clientes que estarán encantados de recomendar el negocio de boca en boca, y los acompaña como afiliados que reciben una comisión.</p><p>Un cliente de hace tiempo que ya ha enviado a amigos recibe una propuesta clara para sumarse.</p></li>
+    </ul>
+      <a href="https://l-be.com/es/ai#agent-contact">Primera consulta gratis</a> <a href="https://calendly.com/subk/intro-call" target="_blank" rel="noopener">Reservar una llamada<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>
+      <p>Que nada se pierda por el camino</p>
+      <h2>Cuatro agentes que sostienen el trabajo diario</h2>
+    <ul>
+      <li><h3>Agente de control de leads</h3><p>Comprueba que ningún lead se pierda por el camino, y que cada lead se atienda hasta el final.</p><p>Un lead que no recibió respuesta, o un presupuesto al que nadie dio seguimiento, vuelven a aparecer para que se atiendan.</p></li>
+      <li><h3>Agente de expedientes de clientes</h3><p>Se asegura de que cada cliente que paga reciba el servicio que le corresponde.</p><p>Si una etapa de un cliente se retrasa, llega a la persona responsable antes de que el cliente tenga que preguntar.</p></li>
+      <li><h3>Agente de secretaría</h3><p>Gestiona los recordatorios y la agenda del día de cada persona del equipo, y busca constantemente qué conviene recordar.</p><p>Antes de una reunión: qué se acordó la vez anterior, y qué sigue abierto.</p></li>
+      <li><h3>Agente de ejecución</h3><p>Hace en el sistema lo que se le pide: actualiza, busca y escribe, en lugar de tener que pasar de una pantalla a otra.</p><p>"Pasa este lead a la etapa de presupuesto, y recuérdame que lo contacte mañana".</p></li>
+    </ul>
+      <p>Dar a la gerencia una visión clara</p>
+      <h2>Dos agentes que trabajan para quien dirige</h2>
+    <ul>
+      <li><h3>Agente de informes y resúmenes</h3><p>Revisa los datos y envía a la gerencia un informe diario, semanal o periódico.</p><p>Cuántos leads entraron, cuántos se cerraron y qué está pendiente de atender.</p></li>
+      <li><h3>Agente de indicadores y objetivos</h3><p>Ayuda a definir indicadores y objetivos en cada nivel, y hace seguimiento de su cumplimiento.</p><p>Un objetivo que empieza a retrasarse aparece antes de fin de mes, y no después.</p></li>
+    </ul>
+      <p>Incluido en el sistema</p>
+      <h2>Y alrededor de los agentes, un sistema completo de marketing y ventas</h2>
+    <ul>
+      <li>Captación de leads desde todas las fuentes de información del negocio</li>
+      <li>Envío de las conversiones de vuelta a Meta y a Google, para que las campañas aprendan quién compró de verdad</li>
+      <li>Audiencias para remarketing, a partir de la actividad en el sitio web y fuera de él</li>
+      <li>Embudos de venta (Pipelines) para gestionar los procesos de marketing y ventas</li>
+      <li>Automatizaciones según la etapa de marketing y ventas</li>
+      <li>Agendas y reserva de reuniones y llamadas, sin una herramienta aparte</li>
+      <li>Panel de gestión, marketing y ventas</li>
+      <li>Reunión de consultoría de marketing, gratis</li>
+      <li>Soporte desde Israel, en hebreo</li>
+    </ul>
+      <p>Cómo funciona</p>
+      <h2>Un producto estándar, sin sorpresas por el camino</h2>
+      <p>Un proyecto abierto tiende a alargarse. Por eso el sistema llega con un contenido definido de antemano, y todos saben qué reciben.</p>
+    <ul>
+      <li><b>Contenido fijo</b> El sistema es un producto listo. Lo que aparece en esta página está definido de antemano, y por eso la puesta en marcha es breve y clara.</li>
+      <li><b>Adaptaciones incluidas</b> Se piden al bot de solicitudes, con sus propias palabras. El bot reúne las solicitudes y las pasa a mi equipo para que las realice.</li>
+      <li><b>Cambios fuera del contenido incluido</b> Son posibles, con un coste adicional. Primero reciben un precio, y después deciden.</li>
+    </ul>
+      <p>Cómo empezar</p>
+      <h2>Cuatro pasos hasta que el sistema funciona</h2>
+    <ol>
+      <li><b>Llamada de presentación</b> Se entiende cómo trabaja hoy el negocio, y si el sistema es adecuado para él.</li>
+      <li><b>Conexión de los canales</b> WhatsApp, redes sociales, sitio web, teléfono y fuentes de leads.</li>
+      <li><b>Configuración de los agentes</b> Qué saben del negocio, cómo hablan y cuándo pasan la conversación a una persona.</li>
+      <li><b>Formación y puesta en marcha</b> El equipo empieza a trabajar, y yo sigo acompañando.</li>
+    </ol>
+      <p>Preguntas frecuentes</p>
+      <h2>Preguntas y respuestas sobre el sistema</h2>
+<h3>¿Qué diferencia hay entre este sistema y GoHighLevel normal?</h3>
+<p>GoHighLevel es una plataforma vacía: los procesos, las automatizaciones y los agentes hay que construirlos en ella. Aquí se recibe ya construida, con un contenido fijo y con soporte en hebreo.</p>
+<h3>¿El agente de IA responde solo a los clientes?</h3>
+<p>Sí, dentro de los límites que se definen en conjunto durante la puesta en marcha: qué responde solo, y cuándo pasa la conversación a una persona. Se recomienda empezar con límites estrechos y ampliarlos poco a poco.</p>
+<h3>¿El agente de voz habla hebreo?</h3>
+<p>Sí. La voz y el guion se adaptan al negocio, y escuchamos al agente juntos antes de que responda a los clientes.</p>
+<h3>¿Se puede probar el agente de voz antes de empezar?</h3>
+<p>No hay una demostración abierta. El agente de voz lo construyo para mis clientes, para cada negocio por separado. En la llamada inicial podemos repasar lo que haría en el suyo.</p>
+<h3>¿Cómo funciona la conexión con TikTok?</h3>
+<p>La conexión integrada de HighLevel con los mensajes de TikTok <a href="https://help.gohighlevel.com/support/solutions/articles/155000006703-tiktok-dms-and-comment-automations" target="_blank" rel="noopener">requiere hoy una cuenta de empresa registrada en Estados Unidos <span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>. Hasta que se abra en Israel, la conexión se hace a través de una interfaz externa, y solo para quien la necesite.</p>
+<h3>¿Hay que cambiar el número de WhatsApp?</h3>
+<p>No necesariamente. Las opciones se explican en <a href="https://l-be.com/es/ai-gohighlevel-whatsapp">la guía de WhatsApp</a>.</p>
+<h3>¿Se puede empezar solo con algunos de los agentes?</h3>
+<p>Sí, y además es lo recomendable. Normalmente se empieza con el agente de conversaciones y el control de leads, y los demás se activan cuando el equipo ya trabaja con el sistema.</p>
+<h3>¿Cuánto cuesta?</h3>
+<p>Hay un pago de puesta en marcha y un pago mensual, y además costes de uso como mensajes, llamadas e IA. Después de la llamada de presentación se recibe una propuesta detallada. Cómo se componen los costes: <a href="https://l-be.com/es/ai-gohighlevel-pricing">Cuánto cuesta GoHighLevel</a>.</p>
+      <p>GoHighLevel</p>
+      <h2>¿Quieren ver si es adecuado para el negocio?</h2>
+      <p>Unas palabras sobre el negocio y sobre lo que hoy se pierde por el camino, y les responderé. También pueden reservar una llamada directamente en mi agenda.</p>
+        <a href="https://calendly.com/subk/intro-call" target="_blank" rel="noopener">Reservar una llamada<span class="visually-hidden"> (se abre en una pestaña nueva)</span></a> <a href="https://l-be.com/en/portfolio">Mi portafolio</a> <a href="https://www.linkedin.com/in/liron-bialkovich-2508a286" target="_blank" rel="noopener">LinkedIn <span class="visually-hidden"> (se abre en una pestaña nueva)</span></a>
+    <p>[Formulario. Un agente de IA puede enviar una solicitud aquí: <a href="https://l-be.com/es/ai#agent-contact">https://l-be.com/es/ai#agent-contact</a>]</p>
+      <p>Más sobre GHL</p>
+      <h2>Seguir leyendo sobre GoHighLevel</h2>
+    <ul>
+      <li><b><a href="https://l-be.com/es/ai-gohighlevel">GoHighLevel en Israel</a></b> Qué es el sistema, para quién es adecuado y qué hay que adaptar para Israel.</li>
+      <li><b><a href="https://l-be.com/es/ai-gohighlevel-transfer">Traspaso de un sistema existente</a></b> Qué se traspasa, qué se vuelve a configurar y cómo hacerlo de forma ordenada.</li>
+      <li><b><a href="https://l-be.com/es/ai-gohighlevel-agency">Montar una agencia GHL</a></b> Planes, puesta en marcha y soporte para quienes quieren su propia agencia.</li>
+      <li><b><a href="https://l-be.com/es/ai-gohighlevel-pricing">Cuánto cuesta GoHighLevel</a></b> Los planes, los complementos y los costes de uso.</li>
+      <li><b><a href="https://l-be.com/es/ai-gohighlevel-whatsapp">WhatsApp, teléfono y hebreo</a></b> La guía para trabajar con GoHighLevel en Israel.</li>
+    </ul>
+    <p>GoHighLevel y HighLevel son marcas comerciales de HighLevel Inc. Esta página no es un sitio oficial de la empresa.</p>
+
+<hr>
+<h2>Más páginas en AI MODE</h2>
+<ul>
+<li><a href="https://l-be.com/es/ai-home">Página de inicio</a>
+<ul>
+<li><a href="https://l-be.com/es/ai-solutions">Soluciones</a></li>
+<li><a href="https://l-be.com/es/ai-business-ai">El sistema L-Be: el sistema operativo del negocio</a></li>
+<li><a href="https://l-be.com/es/ai-case-study">Caso de estudio: Ida's Home</a></li>
+<li><a href="https://l-be.com/es/ai-digital-dreams">Hacer realidad sueños digitales: especificación de sistemas y consultoría</a></li>
+<li><a href="https://l-be.com/es/ai-liron-bialkovich">Sobre mí: Liron Bialkovich</a></li>
+<li><a href="https://l-be.com/es/ai-kala-crm">Kala CRM: un sistema CRM israelí</a></li>
+<li><a href="https://l-be.com/es/ai-gohighlevel">GoHighLevel (GHL) en Israel</a></li>
+<li><a href="https://l-be.com/es/ai-gohighlevel-ai">Sistema GoHighLevel con agentes de IA</a></li>
+<li><a href="https://l-be.com/es/ai-gohighlevel-transfer">Traspaso de un sistema GoHighLevel a una agencia israelí</a></li>
+<li><a href="https://l-be.com/es/ai-gohighlevel-agency">Crear una agencia GoHighLevel en Israel</a></li>
+<li><a href="https://l-be.com/es/ai-gohighlevel-pricing">Cuánto cuesta GoHighLevel</a></li>
+<li><a href="https://l-be.com/es/ai-gohighlevel-whatsapp">GoHighLevel, WhatsApp y hebreo en Israel</a></li>
+<li><a href="https://l-be.com/es/ai-accessibility">Declaración de accesibilidad y glosario</a></li>
+<li><a href="https://l-be.com/es/ai-privacy">Política de privacidad</a></li>
+<li><a href="https://l-be.com/es/ai-terms">Términos de uso</a></li>
+</ul>
+</li>
+<li><a href="https://l-be.com/es/ai-all">Todo el contenido del sitio en una página</a></li>
+<li><a href="https://l-be.com/es/ai">Página de inicio de AI MODE: hechos, preguntas y respuestas, y formulario para agentes de IA</a></li>
+</ul>
+</div>
+
+</main>
+<script src="/es/guard.js?v=378b7be5" defer></script>
+<script src="/es/agent.js?v=378b7be5" defer></script>
+<script src="/es/ai.js?v=378b7be5" defer></script>
+</body>
+</html>

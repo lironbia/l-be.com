@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>מערכת GoHighLevel עם סוכני AI · AI MODE · L-Be</title>
+<meta name="description" content="גרסת AI MODE של העמוד &quot;מערכת GoHighLevel עם סוכני AI&quot; באתר L-Be: התוכן המלא של העמוד, בלי עיצוב.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://l-be.com/gohighlevel-ai">
+<link rel="alternate" type="text/markdown" href="https://l-be.com/llms-full.txt" title="Full site content as Markdown">
+<link rel="icon" type="image/png" href="https://l-be.com/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="he_IL">
+<meta property="og:site_name" content="L-Be">
+<meta property="og:title" content="מערכת GoHighLevel עם סוכני AI · AI MODE · L-Be">
+<meta property="og:description" content="גרסת AI MODE של העמוד &quot;מערכת GoHighLevel עם סוכני AI&quot; באתר L-Be: התוכן המלא של העמוד, בלי עיצוב.">
+<meta property="og:url" content="https://l-be.com/gohighlevel-ai">
+<meta property="og:image" content="https://l-be.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://assets.calendly.com; style-src 'self' 'unsafe-inline' https://assets.calendly.com; img-src 'self' data: blob: https://assets.calendly.com; font-src 'self'; connect-src 'self' https://hook.eu1.make.com; frame-src https://calendly.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<style>
+/* Written to read like the Markdown it mirrors: one column, monospace, visible structure markers. */
+body{margin:0;background:#fff;color:#111;font:14px/1.55 ui-monospace,"Cascadia Mono",Consolas,"Courier New",monospace}
+main{max-width:76ch;margin:0 auto;padding:1rem}
+pre{margin:0 0 1rem;font:inherit;direction:ltr;text-align:left;white-space:pre-wrap;color:#555}
+h1,h2,h3,h4{font:inherit;font-weight:700;margin:1.25rem 0 .25rem}
+h1::before{content:"# "}h2::before{content:"## "}h3::before{content:"### "}h4::before{content:"#### "}
+h1::before,h2::before,h3::before,h4::before,li::before,blockquote::before,hr::before{color:#555;font-weight:400}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+a:focus-visible{outline:3px solid #0b3d91;outline-offset:2px}
+/* Way back to the regular site, always in reach */
+.bar{position:sticky;top:0;z-index:2;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;padding:.5rem 1rem;background:#fff;border-bottom:1px solid #111;font-size:14px}
+.bar a,.bar button{display:inline-flex;align-items:center;min-height:44px;padding:0 .75rem;border:1px solid #111;color:#111;background:#fff;text-decoration:none;font:inherit;font-weight:700;cursor:pointer}
+.bar a.dark{background:#111;color:#fff}
+.bar .real-off,.bar .real-note{display:none}
+/* REAL AI MODE (a joke): the whole page shrunk into one small square in the middle of the screen. Pure CSS. */
+#real:target~.bar .real-on{display:none}
+#real:target~.bar .real-off{display:inline-flex}
+#real:target~.bar .real-note{display:inline}
+#real:target~main{position:fixed;left:50%;top:50%;box-sizing:border-box;width:560vmin;height:560vmin;max-width:none;margin:0;padding:12vmin;overflow:auto;line-height:1.05;background:#fff;border:10px solid #111;transform:translate(-50%,-50%) scale(.1)}
+#real:target~main *{margin:0}
+/* Contact form for AI agents: reads like a request body, works like a normal form */
+.agent{margin:1.5rem 0 0;padding:1rem 1.25rem 1.25rem;background:#0e1420;color:#e8edf5}
+.agent h2{margin-top:0}
+.agent h2::before{color:#7ad3a0}
+.agent a{color:#b9daf7}
+.agent pre{color:#a9efc6;overflow-x:auto;white-space:pre}
+.agent .row{display:grid;grid-template-columns:16ch minmax(0,1fr);gap:.25rem .75rem;align-items:start;margin:.75rem 0}
+.agent .key{color:#74b4f2;text-align:left;padding-top:.7rem}
+.agent .hint{margin:.2rem 0 0;color:#cfd6e2;font-size:13px}
+.agent input[type=text],.agent textarea{box-sizing:border-box;width:100%;min-height:44px;padding:.6rem .7rem;font:inherit;color:#fff;background:#141b2b;border:1px solid #74b4f2;border-radius:0}
+.agent .check{display:flex;gap:.6rem;align-items:center;min-height:44px}
+.agent .check input{width:22px;height:22px;accent-color:#a9efc6}
+.agent [aria-invalid]{border-color:#f8a09b;outline:2px solid #f8a09b}
+.agent input:focus-visible,.agent textarea:focus-visible,.agent button:focus-visible{outline:3px solid #a9efc6;outline-offset:2px}
+.agent button{min-height:44px;padding:0 1.25rem;font:inherit;font-weight:700;color:#0e1420;background:#a9efc6;border:0;cursor:pointer}
+.agent-status{min-height:1.5em;margin:.75rem 0 0;direction:rtl;text-align:right;white-space:pre-wrap}
+.agent-status[data-state=error]{color:#f8a09b}
+@media (max-width:40rem){.agent .row{grid-template-columns:minmax(0,1fr)}.agent .key{padding-top:0}}
+.agent form[data-sent] .row,.agent form[data-sent] button[type=submit]{display:none}
+.agent .form-again{display:none;margin-top:.75rem;background:transparent;color:#a9efc6;border:1px solid #a9efc6}
+.agent form[data-sent] .form-again{display:inline-block}
+p{margin:.25rem 0}
+ul,ol{margin:.25rem 0;padding:0;list-style:none}
+ul ul{padding-inline-start:2ch}
+li{padding:.2rem 0}
+li::before{content:"- "}
+blockquote{margin:.5rem 0}blockquote::before{content:"> "}
+hr{border:0;margin:1rem 0;height:auto}hr::before{content:"---"}
+a{color:#0b3d91}
+.copy-prompt{min-height:44px;padding:0 1rem;font:inherit;font-weight:700;color:#fff;background:#111;border:1px solid #111;cursor:pointer}
+table{border-collapse:collapse;margin:.5rem 0}th,td{border:1px solid #555;padding:.2rem .6rem;text-align:start}
+dt{font-weight:700;margin-top:.5rem}dd{margin:0}
+[lang="en"]{direction:ltr;text-align:left}
+</style>
+</head>
+<body>
+<span id="real"></span>
+<nav class="bar" aria-label="ניווט AI MODE">
+<a class="dark" href="https://l-be.com/gohighlevel-ai">→ לעמוד הרגיל</a>
+<a href="https://l-be.com/ai#tree">עץ האתר</a>
+<a href="https://l-be.com/ai-all">כל האתר בעמוד אחד</a>
+<a href="https://l-be.com/ai#agent-contact">צור קשר</a>
+<button type="button" id="copy-ai">העתקת התוכן</button>
+<span id="copy-ai-status" role="status"></span>
+<a class="real-on" href="#real" lang="en">REAL AI MODE</a>
+<a class="real-off" href="#">חזרה לגודל אנושי</a>
+<span class="real-note">ככה AI אוהב לקרוא: צפוף, קטן ובלי רווחים.</span>
+</nav>
+<main>
+<div id="ai-content">
+<pre>---
+url: https://l-be.com/ai-gohighlevel-ai
+canonical: https://l-be.com/gohighlevel-ai
+site_tree: https://l-be.com/ai#tree
+whole_site: https://l-be.com/ai-all
+language: he
+updated: 2026-10-12
+---</pre>
+<p><a href="https://l-be.com/ai-gohighlevel">GoHighLevel בישראל</a></p>
+      <h1>מערכת GoHighLevel עם עשרה סוכני AI</h1>
+      <p>כל השיחות, הלידים והלקוחות של העסק במערכת אחת, וסוכני AI שעובדים בתוכה: עונים, עוקבים, מזכירים ומדווחים. מוצר מוכן, עם תכולה קבועה ותמיכה בעברית.</p>
+      <a href="https://l-be.com/ai#agent-contact">לייעוץ ראשוני חינם</a>
+      <a href="https://calendly.com/subk/intro-call" target="_blank" rel="noopener">לתיאום שיחה ביומן<span class="visually-hidden"> (נפתח בלשונית חדשה)</span></a>
+      <p>בשביל מה</p>
+      <h2>עסק שלא מאבד לידים, לקוחות ומידע</h2>
+    <ul>
+      <li><b>כל ליד מטופל עד הסוף</b> פנייה מכל ערוץ נכנסת למקום אחד, ויש מי שבודק שהיא לא נשכחה.</li>
+      <li><b>כל לקוח מקבל את מה שמגיע לו</b> השירות לא תלוי בזיכרון של מי שבמשמרת. המערכת עוקבת ומתריעה.</li>
+      <li><b>ההנהלה רואה מה קורה</b> דוחות, מדדים ויעדים מגיעים אליכם, בלי לרדוף אחרי נתונים.</li>
+    </ul>
+      <p>ערוצים</p>
+      <h2>כל השיחות נכנסות למקום אחד</h2>
+      <p>לא משנה מאיפה פנו אליכם. השיחה, ההיסטוריה והטיפול נמצאים באותו כרטיס לקוח.</p>
+    <ul>
+      <li>וואטסאפ</li>
+      <li>פייסבוק</li>
+      <li>אינסטגרם</li>
+      <li>צ'אט באתר</li>
+      <li>סוכן קולי בטלפון</li>
+      <li>טיקטוק, דרך ממשק חיצוני</li>
+    </ul>
+      <p>מול לידים ולקוחות</p>
+      <h2>ארבעה סוכנים שמדברים, כותבים ושומרים על הקשר</h2>
+    <ul>
+      <li><h3>סוכן שיחות</h3><p>משוחח עם לידים ולקוחות בכל הערוצים.</p><p>אותו סוכן ממלא כמה תפקידים, לפי השלב של הלקוח: טיוב לידים, Pre-Sale, מכירה, מעקבים, אונבורדינג ללקוחות חדשים, ליווי, שירות, תמיכה ו-Post-Sale.</p></li>
+      <li><h3>סוכן תוכן</h3><p>כותב הודעות ואימיילים ללקוחות.</p><p>הודעת פתיחה לליד חדש, תזכורת לפני פגישה או מייל ללקוחות שלא קנו זמן מה.</p></li>
+      <li><h3>סוכן משובים והמלצות</h3><p>מבקש משוב מכל לקוח ברגע שמתאים לו, ומקל על מי שרוצה להמליץ להשאיר המלצה.</p><p>לקוח כתב שהוא לא מרוצה? האחראי מקבל התראה, ואפשר לטפל בזמן.</p></li>
+      <li><h3>סוכן שגרירים ושותפים</h3><p>מאתר לקוחות שישמחו להמליץ על העסק מפה לאוזן, ומלווה אותם כשותפים שמקבלים עמלה.</p><p>לקוח ותיק שכבר שלח חברים מקבל הצעה מסודרת להצטרף.</p></li>
+    </ul>
+      <a href="https://l-be.com/ai#agent-contact">לייעוץ ראשוני חינם</a>
+      <a href="https://calendly.com/subk/intro-call" target="_blank" rel="noopener">לתיאום שיחה ביומן<span class="visually-hidden"> (נפתח בלשונית חדשה)</span></a>
+      <p>דואגים שכלום לא נופל</p>
+      <h2>ארבעה סוכנים שמחזיקים את העבודה היומיומית</h2>
+    <ul>
+      <li><h3>סוכן בקרת לידים</h3><p>בודק שאף ליד לא נופל בין הכיסאות, ושכל ליד מטופל עד תום.</p><p>ליד שלא קיבל תשובה, או הצעה שאף אחד לא חזר אליה, עולים שוב לטיפול.</p></li>
+      <li><h3>סוכן תיקי לקוחות</h3><p>מוודא שכל לקוח משלם מקבל את השירות שמגיע לו.</p><p>שלב שהתעכב אצל לקוח מגיע לאחראי לפני שהלקוח צריך לשאול.</p></li>
+      <li><h3>סוכן מזכירה</h3><p>מנהל לכל אחד בצוות את התזכורות ואת סדר היום, ומחפש כל הזמן מה כדאי להזכיר.</p><p>לפני פגישה: מה סוכם בפעם הקודמת, ומה עוד פתוח.</p></li>
+      <li><h3>סוכן ביצוע</h3><p>עושה במערכת את מה שמבקשים ממנו: מעדכן, מחפש וכותב, במקום לעבור בין מסכים.</p><p>"תעביר את הליד הזה לשלב הצעת מחיר, ותזכיר לי לחזור אליו מחר".</p></li>
+    </ul>
+      <p>נותנים להנהלה תמונה</p>
+      <h2>שני סוכנים שעובדים בשביל מי שמנהל</h2>
+    <ul>
+      <li><h3>סוכן דוחות וסיכומים</h3><p>עובר על הנתונים ושולח למנהלים דיווח יומי, שבועי או תקופתי.</p><p>כמה לידים נכנסו, כמה נסגרו, ומה מחכה לטיפול.</p></li>
+      <li><h3>סוכן מדדים ויעדים</h3><p>עוזר להגדיר מדדים ויעדים בכל רמה, ועוקב אחרי העמידה בהם.</p><p>יעד שמתחיל לפגר מופיע לפני סוף החודש, ולא אחריו.</p></li>
+    </ul>
+      <p>כלול במערכת</p>
+      <h2>ומסביב לסוכנים, מערכת שיווק ומכירות שלמה</h2>
+    <ul>
+      <li>קליטת לידים מכל מקורות המידע של העסק</li>
+      <li>דיווח המרות חזרה ל-Meta ול-Google, כדי שהקמפיינים ילמדו מי באמת קנה</li>
+      <li>קהלים לרימרקטינג, מפעילות באתר ומחוץ לו</li>
+      <li>פייפליינים לניהול תהליכי השיווק והמכירה</li>
+      <li>אוטומציות לפי שלב השיווק והמכירה</li>
+      <li>יומנים וקביעת פגישות ושיחות, בלי כלי נפרד</li>
+      <li>דשבורד ניהול, שיווק ומכירות</li>
+      <li>פגישת ייעוץ שיווקי, חינם</li>
+      <li>תמיכה כחול לבן, בעברית</li>
+    </ul>
+      <p>איך זה עובד</p>
+      <h2>מוצר מדף, בלי הפתעות בדרך</h2>
+      <p>פרויקט פתוח נוטה להימשך. לכן המערכת מגיעה עם תכולה שנקבעה מראש, וכולם יודעים מה מקבלים.</p>
+    <ul>
+      <li><b>תכולה קבועה</b> המערכת היא מוצר מוכן. מה שמופיע בעמוד הזה מוגדר מראש, ולכן ההקמה קצרה וברורה.</li>
+      <li><b>התאמות שכלולות</b> מבקשים מבוט הבקשות במילים שלכם. הוא מרכז את הבקשות ומעביר אותן לצוות שלי לביצוע.</li>
+      <li><b>שינויים מעבר לתכולה</b> אפשריים, בתוספת תשלום. קודם מקבלים מחיר, ואז מחליטים.</li>
+    </ul>
+      <p>איך מתחילים</p>
+      <h2>ארבעה צעדים עד שהמערכת עובדת</h2>
+    <ol>
+      <li><b>שיחת היכרות</b> מבינים איך העסק עובד היום, ואם המערכת מתאימה לו.</li>
+      <li><b>חיבור הערוצים</b> וואטסאפ, רשתות, אתר, טלפון ומקורות הלידים.</li>
+      <li><b>הגדרת הסוכנים</b> מה הם יודעים על העסק, איך הם מדברים, ומתי הם מעבירים לאדם.</li>
+      <li><b>הדרכה ועלייה לאוויר</b> הצוות מתחיל לעבוד, ואני ממשיך ללוות.</li>
+    </ol>
+      <p>שאלות נפוצות</p>
+      <h2>שאלות ותשובות על המערכת</h2>
+<h3>מה ההבדל בין המערכת הזו לבין GoHighLevel רגיל?</h3>
+<p>GoHighLevel היא פלטפורמה ריקה: את התהליכים, האוטומציות והסוכנים צריך לבנות בה. כאן מקבלים אותה אחרי שנבנתה, עם תכולה קבועה ועם תמיכה בעברית.</p>
+<h3>סוכן ה-AI עונה לבד ללקוחות?</h3>
+<p>כן, בגבולות שמגדירים יחד בהקמה: על מה הוא עונה לבד, ומתי הוא מעביר את השיחה לאדם. מומלץ להתחיל מגבולות צרים ולהרחיב אותם בהדרגה.</p>
+<h3>הסוכן הקולי מדבר עברית?</h3>
+<p>כן. הקול והתסריט מותאמים לעסק, ושומעים את הסוכן יחד לפני שהוא עונה ללקוחות.</p>
+<h3>אפשר להתנסות בסוכן הקולי לפני שמתחילים?</h3>
+<p>אין הדגמה פתוחה. את הסוכן הקולי אני בונה ללקוחות שלי, לכל עסק בנפרד. בשיחת ההיכרות אפשר לעבור על מה שהוא יעשה אצלכם.</p>
+<h3>איך עובד החיבור לטיקטוק?</h3>
+<p>החיבור המובנה של HighLevel להודעות בטיקטוק <a href="https://help.gohighlevel.com/support/solutions/articles/155000006703-tiktok-dms-and-comment-automations" target="_blank" rel="noopener">דורש היום חשבון עסקי שרשום בארצות הברית<span class="visually-hidden"> (נפתח בלשונית חדשה)</span></a>. עד שזה ייפתח בישראל, החיבור נעשה דרך ממשק חיצוני, ורק למי שצריך אותו.</p>
+<h3>צריך להחליף את המספר בוואטסאפ?</h3>
+<p>לא בהכרח. האפשרויות מוסברות <a href="https://l-be.com/ai-gohighlevel-whatsapp">במדריך לוואטסאפ</a>.</p>
+<h3>אפשר להתחיל רק מחלק מהסוכנים?</h3>
+<p>כן, וזה גם מומלץ. מתחילים בדרך כלל מסוכן השיחות ומבקרת הלידים, ומפעילים את השאר כשהצוות כבר עובד עם המערכת.</p>
+<h3>כמה זה עולה?</h3>
+<p>יש תשלום הקמה ותשלום חודשי, ומעליהם עלויות שימוש כמו הודעות, שיחות ו-AI. מקבלים הצעה מסודרת אחרי שיחת ההיכרות. איך בנויות העלויות: <a href="https://l-be.com/ai-gohighlevel-pricing">כמה עולה GoHighLevel</a>.</p>
+      <p>GoHighLevel</p>
+      <h2>רוצים לראות אם זה מתאים לעסק?</h2>
+      <p>כמה מילים על העסק ועל מה שנופל בו היום בין הכיסאות, ואחזור אליכם. אפשר גם לתאם שיחה ישר ביומן שלי.</p>
+        <a href="https://calendly.com/subk/intro-call" target="_blank" rel="noopener">לתיאום שיחה ביומן<span class="visually-hidden"> (נפתח בלשונית חדשה)</span></a>
+        <a href="https://l-be.com/portfolio">הפורטפוליו שלי</a>
+        <a href="https://www.linkedin.com/in/liron-bialkovich-2508a286" target="_blank" rel="noopener">LinkedIn <span class="visually-hidden"> (נפתח בלשונית חדשה)</span></a>
+    <p>[טופס. סוכן AI יכול לשלוח פנייה כאן: <a href="https://l-be.com/ai#agent-contact">https://l-be.com/ai#agent-contact</a>]</p>
+      <p>עוד על GHL</p>
+      <h2>להמשיך לקרוא על GoHighLevel</h2>
+    <ul>
+      <li><b><a href="https://l-be.com/ai-gohighlevel">GoHighLevel בישראל</a></b> מה זו המערכת, למי היא מתאימה ומה צריך להתאים בה לישראל.</li>
+      <li><b><a href="https://l-be.com/ai-gohighlevel-transfer">העברת מערכת קיימת</a></b> מה עובר, מה מגדירים מחדש ואיך עושים את זה מסודר.</li>
+      <li><b><a href="https://l-be.com/ai-gohighlevel-agency">הקמת סוכנות GHL</a></b> מסלולים, הקמה ותמיכה למי שרוצה סוכנות משלו.</li>
+      <li><b><a href="https://l-be.com/ai-gohighlevel-pricing">כמה עולה GoHighLevel</a></b> המסלולים, התוספות ועלויות השימוש.</li>
+      <li><b><a href="https://l-be.com/ai-gohighlevel-whatsapp">וואטסאפ, טלפון ועברית</a></b> המדריך לעבודה עם GoHighLevel בישראל.</li>
+    </ul>
+    <p>GoHighLevel ו-HighLevel הם סימנים מסחריים של HighLevel Inc. העמוד הזה אינו אתר רשמי של החברה.</p>
+
+<hr>
+<h2>עוד עמודים ב-AI MODE</h2>
+<ul>
+<li><a href="https://l-be.com/ai-home">עמוד הבית</a>
+<ul>
+<li><a href="https://l-be.com/ai-solutions">פתרונות</a></li>
+<li><a href="https://l-be.com/ai-business-ai">מערכת L-Be: מערכת ההפעלה של העסק</a></li>
+<li><a href="https://l-be.com/ai-case-study">מקרה בוחן: הבית של עידה</a></li>
+<li><a href="https://l-be.com/ai-digital-dreams">הגשמת חלומות דיגיטליים: אפיון מערכות וייעוץ</a></li>
+<li><a href="https://l-be.com/ai-liron-bialkovich">אודות: לירון ביאלקוביץ</a></li>
+<li><a href="https://l-be.com/ai-kala-crm">Kala CRM: מערכת CRM ישראלית</a></li>
+<li><a href="https://l-be.com/ai-gohighlevel">GoHighLevel (GHL) בישראל</a></li>
+<li><a href="https://l-be.com/ai-gohighlevel-ai">מערכת GoHighLevel עם סוכני AI</a></li>
+<li><a href="https://l-be.com/ai-gohighlevel-transfer">העברת מערכת GoHighLevel לסוכנות ישראלית</a></li>
+<li><a href="https://l-be.com/ai-gohighlevel-agency">הקמת סוכנות GoHighLevel בישראל</a></li>
+<li><a href="https://l-be.com/ai-gohighlevel-pricing">כמה עולה GoHighLevel</a></li>
+<li><a href="https://l-be.com/ai-gohighlevel-whatsapp">GoHighLevel, וואטסאפ ועברית בישראל</a></li>
+<li><a href="https://l-be.com/ai-accessibility">הצהרת נגישות ומילון מונחים</a></li>
+<li><a href="https://l-be.com/ai-privacy">מדיניות פרטיות</a></li>
+<li><a href="https://l-be.com/ai-terms">תנאי שימוש</a></li>
+</ul>
+</li>
+<li><a href="https://l-be.com/ai-all">כל תוכן האתר בעמוד אחד</a></li>
+<li><a href="https://l-be.com/ai">עמוד הבית של AI MODE: עובדות, שאלות ותשובות וטופס לסוכני AI</a></li>
+</ul>
+</div>
+
+</main>
+<script src="guard.js?v=378b7be5" defer></script>
+<script src="agent.js?v=378b7be5" defer></script>
+<script src="ai.js?v=378b7be5" defer></script>
+</body>
+</html>
